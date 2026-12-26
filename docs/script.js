@@ -207,6 +207,7 @@ function bindRowClick(tr, row) {
 
 async function loadRanking() {
   const request = ++rankingRequest;
+  document.getElementById("netbuyUnit").disabled = currentMetric !== "netbuy";
   if (currentMetric === "netbuy") {
     await loadNetbuyRanking(request);
   } else {
@@ -232,13 +233,19 @@ async function loadNetbuyRanking(request) {
     );
     if (request !== rankingRequest) return;
     const rows = payload.data || [];
+    const wantShares = document.getElementById("netbuyUnit").value === "shares";
+    const showShares = wantShares && rows.every(row =>
+      ["foreign", "trust", "dealer", "total"].every(key => Number.isSafeInteger(row.shares?.[key])));
+    const unit = showShares ? "股" : "張";
+    head.querySelector("th:last-child").textContent = "合計(" + unit + ")";
     const range = payload.date_range
       ? `${payload.date_range.start} ~ ${payload.date_range.end}`
       : "";
     subtitle.textContent =
-      `最近 ${payload.trading_days || currentWindow} 個交易日三大法人累計買賣超（張）` +
+      `最近 ${payload.trading_days || currentWindow} 個交易日三大法人累計買賣超（${unit}）` +
       (range ? `｜${range}` : "") +
-      "｜5/10/30 日可對照富邦驗證";
+      (showShares ? "｜股數可直接加總" :
+        (wantShares ? "｜未取得股數，改以張顯示" : "") + "｜各欄以股數獨立取整，分項加總可能與合計有差異");
 
     const filtered = applyMarketFilter(rows);
     tbody.innerHTML = "";
@@ -248,14 +255,15 @@ async function loadNetbuyRanking(request) {
     }
     filtered.slice(0, 50).forEach((row, idx) => {
       const tr = document.createElement("tr");
+      const value = showShares ? row.shares : row;
       tr.innerHTML = `
         <td>${idx + 1}</td>
         <td></td>
         <td></td>
-        <td class="${netClass(row.foreign)}">${signedNumber(row.foreign)}</td>
-        <td class="${netClass(row.trust)}">${signedNumber(row.trust)}</td>
-        <td class="${netClass(row.dealer)}">${signedNumber(row.dealer)}</td>
-        <td class="${netClass(row.total)}"><strong>${signedNumber(row.total)}</strong></td>
+        <td class="${netClass(value.foreign)}">${signedNumber(value.foreign)}</td>
+        <td class="${netClass(value.trust)}">${signedNumber(value.trust)}</td>
+        <td class="${netClass(value.dealer)}">${signedNumber(value.dealer)}</td>
+        <td class="${netClass(value.total)}"><strong>${signedNumber(value.total)}</strong></td>
       `;
       bindRowClick(tr, row);
       tbody.appendChild(tr);
@@ -628,6 +636,8 @@ document.addEventListener("DOMContentLoaded", () => {
     currentWindow = parseInt(windowSel.value, 10);
     loadRanking();
   });
+
+  document.getElementById("netbuyUnit").addEventListener("change", loadRanking);
 
   metricSel.addEventListener("change", () => {
     currentMetric = metricSel.value;

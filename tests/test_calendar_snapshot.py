@@ -87,3 +87,21 @@ class BaselineTests(unittest.TestCase):
         self.assertEqual(result["trust_shares_est"].tolist(), [0, 5])
         with self.assertRaisesRegex(ValueError, "duplicate"):
             updater.build_estimated_holdings(rows, rows, updater.pd.concat([base, base]))
+
+
+class UnitTests(unittest.TestCase):
+    def test_share_totals_are_computed_before_rounding(self):
+        rows = updater.pd.DataFrame([
+            dict(date="2026-12-18", code="0050", name="Example", market="TWSE",
+                 foreign_net=-37580677, trust_net=15480266, dealer_net=-94032852)
+        ])
+        with TemporaryDirectory() as directory:
+            updater.export_netbuy_rankings(rows, [1], directory)
+            for direction in ("up", "down"):
+                path = Path(directory) / f"top_three_inst_netbuy_1_{direction}.json"
+                item, = json.loads(path.read_text())["data"]
+                self.assertEqual(item["total"], -116133)
+                self.assertEqual(item["foreign"] + item["trust"] + item["dealer"], -116134)
+                shares = item["shares"]
+                self.assertEqual(shares["total"], -116133263)
+                self.assertEqual(shares["foreign"] + shares["trust"] + shares["dealer"], shares["total"])

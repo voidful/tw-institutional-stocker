@@ -1013,7 +1013,7 @@ def export_netbuy_rankings(
     直接用官方每日買賣超（外資合計 / 投信 / 自營商合計）在「最近 N 個交易日」加總，
     不依賴外資持股，也不做任何估計，因此可直接對照富邦 zgk 頁面（C=5/10/30）驗證。
 
-    單位：張（= 股 / 1000，四捨五入），與富邦頁面一致。
+    單位為張，各欄從股數獨立換算並用 round 取整。shares 保留加總前後的股數。
     每個視窗輸出買超(up) / 賣超(down) 各 top_n 檔，欄位含外資、投信、自營、合計。
     """
     if flows_all is None or flows_all.empty:
@@ -1060,6 +1060,9 @@ def export_netbuy_rankings(
                     "trust": to_lots(row["trust"]),
                     "dealer": to_lots(row["dealer"]),
                     "total": to_lots(row["total"]),
+                    "shares": {
+                        key: int(row[key]) for key in ("foreign", "trust", "dealer", "total")
+                    },
                 }
             )
         return records
