@@ -5,7 +5,7 @@
 - 自動抓 TWSE/TPEX 三大法人日交易 + 外資持股；
 - 以 inst_baseline.csv 為基準點，校正投信 / 自營商持股；
 - 計算三大法人持股比重；
-- 計算多視窗變化：5 / 20 / 60 / 120 日；
+- 計算多視窗變化：5 / 10 / 20 / 30 日；
 - 輸出 ranking JSON + 每檔股票時序 JSON。
 """
 import json
@@ -17,9 +17,11 @@ from datetime import datetime, timedelta, date
 from zoneinfo import ZoneInfo
 from typing import Optional
 import math
+from functools import lru_cache
 import requests
 import pandas as pd
 
+from build_stock_three_inst_latest import build_snapshot
 from utils_columns import find_col_any, normalize_columns
 
 DATA_DIR = "data"
@@ -87,14 +89,43 @@ def is_weekend(d: date) -> bool:
     return d.weekday() >= 5  # 5=Sat, 6=Sun
 
 
-def get_target_trade_date() -> date:
-    """用台北時間的「今天」，週末往前推到最近一個平日。
+@lru_cache(maxsize=8)
+def market_closures(year: int) -> frozenset[date]:
+    """TWSE lists both closures and the first/last *open* sessions of a year."""
+    try:
+        raw = http_get_bytes(
+            "https://www.twse.com.tw/rwd/zh/holidaySchedule/holidaySchedule",
+            params={"response": "json", "date": f"{year}0101"},
+        )
+        payload = json.loads(raw)
+        if payload.get("stat") != "ok" or not payload.get("data"):
+            raise ValueError("missing holiday schedule")
+        closed = set()
+        for row in payload["data"]:
+            day = date.fromisoformat(row[0])
+            if day.year != year:
+                raise ValueError(f"wrong calendar year: {day}")
+            if "開始交易日" not in row[1] and "最後交易日" not in row[1]:
+                closed.add(day)
+        return frozenset(closed)
+    except (OSError, ValueError, TypeError, KeyError, IndexError, AttributeError, RuntimeError) as exc:
+        # Keep strict latest-date validation. An unavailable schedule is never
+        # evidence that a missing weekday's data may be ignored.
+        print(f"[WARN] TWSE calendar {year} unavailable, checking all weekdays: {exc}")
+        return frozenset()
 
-    GitHub Actions 在台北晚間執行，TWSE/TPEX 當日三大法人買賣超此時已發布；
-    若仍抓昨天，資料會天然落後一天，且連續空回應時不容易被注意到。
-    """
-    target = get_taipei_today()
-    while is_weekend(target):
+
+def is_trading_day(day: date) -> bool:
+    return not is_weekend(day) and day not in market_closures(day.year)
+
+
+def get_target_trade_date() -> date:
+    """A delayed evening job can start after midnight in Taipei."""
+    now = datetime.now(ZoneInfo("Asia/Taipei"))
+    target = now.date()
+    if now.hour < 15:
+        target -= timedelta(days=1)
+    while not is_trading_day(target):
         target -= timedelta(days=1)
     return target
 
@@ -111,7 +142,7 @@ def get_last_date_from_csv(path: str):
 def iter_trading_days(start: date, end: date):
     cur = start
     while cur <= end:
-        if not is_weekend(cur):
+        if is_trading_day(cur):
             yield cur
         cur += timedelta(days=1)
 
@@ -775,6 +806,9 @@ def build_estimated_holdings(
         base = base.dropna(subset=["date"])
         if not base.empty:
             base["date"] = base["date"].dt.date
+            base["code"] = base["code"].astype(str).str.strip()
+            if base.duplicated(["date", "code"]).any():
+                raise ValueError("inst_baseline.csv: duplicate date and stock code")
             merged = merged.merge(
                 base[["date", "code", "trust_shares_base", "dealer_shares_base"]],
                 on=["date", "code"],
@@ -847,12 +881,8 @@ def build_estimated_holdings(
     merged["trust_shares_est"] = base_trust_ff + (merged["trust_cum"] - trust_cum_at_base)
     merged["dealer_shares_est"] = base_dealer_ff + (merged["dealer_cum"] - dealer_cum_at_base)
 
-    # 若沒有任何 baseline，退化為純 cumsum 模型
-    no_base_by_code = (
-        (base_trust_ff == 0.0) & (base_dealer_ff == 0.0)
-    ).groupby(merged["code"]).transform("all")
-    merged.loc[no_base_by_code, "trust_shares_est"] = merged.loc[no_base_by_code, "trust_cum"]
-    merged.loc[no_base_by_code, "dealer_shares_est"] = merged.loc[no_base_by_code, "dealer_cum"]
+    # The two fillna(0) terms already give the cumulative sum when a
+    # baseline is absent. An explicit zero still resets the running balance.
 
     # total_shares 已在前面轉成 float 並 fillna(0.0)
     denom = merged["total_shares"].astype("float64")
@@ -1410,7 +1440,7 @@ def main():
 
     # baseline 校正
     if os.path.exists(INST_BASELINE_PATH):
-        baseline_df = pd.read_csv(INST_BASELINE_PATH, comment="#")
+        baseline_df = pd.read_csv(INST_BASELINE_PATH, comment="#", dtype={"code": str})
         if baseline_df.empty:
             baseline_df = None
     else:
@@ -1429,6 +1459,7 @@ def main():
         target_date,
     )
 
+    build_snapshot(DOCS_DIR)
     print("[INFO] update_all.py completed successfully.")
 
 

@@ -9,7 +9,7 @@
   --bg-card: #1a1a2e;
   --bg-card-hover: #252542;
   --text: #eaeaea;
-  --text-muted: #8b8b9e;
+  --text-muted: #a8acbf;
   --border: #2a2a42;
   --buy: #ff4757;
   --sell: #2ed573;
@@ -175,6 +175,16 @@ body {
   color: var(--text-muted);
 }
 
+.stock-lookup, .checkbox-group {
+  flex-wrap: wrap;
+}
+
+.stock-lookup label, #loadBtn { white-space: nowrap; }
+#chartTitle { scroll-margin-top: 11rem; }
+#ratioChart { max-width: 100%; }
+#rankTable button.badge { border: 1px solid currentColor; cursor: pointer; color: #ff91a2; font-size: .85rem; }
+#rankTable button.badge:focus-visible { outline: 2px solid white; outline-offset: 2px; }
+
 .checkbox-group {
   margin-top: 0.5rem;
 }
@@ -239,21 +249,22 @@ input[type="checkbox"] {
 }
 
 .col {
+  min-width: 0;
   flex: 1 1 400px;
 }
 
 .chart-col {
-  flex: 1.2;
+  flex: 1 1 450px;
 }
 
 .table-col {
-  flex: 0.8;
+  flex: 1 1 510px;
 }
 
 /* Tables */
 .table-container {
   max-height: 400px;
-  overflow-y: auto;
+  overflow: auto;
   border-radius: 8px;
 }
 
@@ -421,6 +432,16 @@ tbody tr:hover {
     font-size: 0.85rem;
   }
 
+  .stock-lookup {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    width: 100%;
+  }
+  #stockInput { min-width: 0; width: 100%; font-size: 1rem; }
+  #stockInput, #loadBtn { min-height: 44px; }
+  #statusText { grid-column: 1 / -1; overflow-wrap: anywhere; }
+  .control-block { max-width: 100%; flex-wrap: wrap; }
+  select { max-width: 100%; }
   .col {
     flex: 1 1 100%;
   }

@@ -4,12 +4,12 @@
 
 ## 新版重點
 
-- 支援多個變化視窗：`WINDOWS = [5, 20, 60, 120]`
+- 支援多個變化視窗：`WINDOWS = [5, 10, 20, 30]`
   - 產出：
     - `docs/data/top_three_inst_change_5_up.json` / `..._down.json`
     - `docs/data/top_three_inst_change_20_up.json` / ...
-    - `docs/data/top_three_inst_change_60_up.json` / ...
-    - `docs/data/top_three_inst_change_120_up.json` / ...
+    - `docs/data/top_three_inst_change_10_up.json` / ...
+    - `docs/data/top_three_inst_change_30_up.json` / ...
   - 前端可透過下拉選單切換視窗。
 
 - 三大法人模型升級：
@@ -32,7 +32,7 @@
 
 - `update_all.py`
   - 從 TWSE / TPEX 抓取：
-    - 三大法人每日買賣超（上市 T86 + 上櫃 3itrade_hedge_result）
+    - 三大法人每日買賣超（上市 T86 + 上櫃 dailyTrade）
     - 外資持股統計（上市 MI_QFIIS + 上櫃 QFII）
   - 以 `inst_baseline.csv` 為基準點，搭配日淨買超推估投信 / 自營商持股。
   - 計算三大法人持股比重與多個視窗的變化值。
@@ -44,12 +44,23 @@
   - 靜態前端（index.html + script.js + style.css）
   - 提供：
     - 隨輸入代碼動態載入該股三法人持股時序。
-    - 以 5 / 20 / 60 / 120 日變化排序的排名表，可點擊列載入該股圖。
+    - 以 5 / 10 / 20 / 30 日變化排序的排名表，可點擊列載入該股圖。
     - 市場過濾（全部 / TWSE / TPEX）與 log scale 切換。
 
 - `.github/workflows/update.yml`
-  - 每天 00:10 UTC 由 GitHub Actions 執行 `python update_all.py`
+  - 每天 11:10 UTC（台北 19:10）由 GitHub Actions 執行 `python update_all.py`
   - 若 `data/` 或 `docs/data/` 有變動，會自動 commit + push 回 main 分支。
+
+## 核對資料日期
+
+每日更新依[證交所開休市日曆](https://www.twse.com.tw/zh/trading/holiday.html)排除休市日與只辦交割的日期，保留春節前最後與春節後首個交易日。台北時間 15 時前以最近已結束的交易日為目標，避免延遲至凌晨的排程誤抓當天。上市或上櫃買賣超的目標日或最低筆數不符時，原有的日期與筆數檢查會阻止發布。
+
+`docs/data/stock_three_inst_latest.json` 在驗證通過後由各檔時序重建。每筆的 `date` 是該檔最後一筆紀錄，不同股票可能不同日。投信、自營商及合計比重含推估值。重建快照不會補抓新行情。
+
+```bash
+python build_stock_three_inst_latest.py
+python -m unittest discover -s tests
+```
 
 ## 本地開發
 

@@ -1,4 +1,6 @@
 let ratioChart = null;
+let stockRequest = 0;
+let rankingRequest = 0;
 let useLogScale = false;
 let marketFilter = "ALL";
 let currentWindow = 20;
@@ -41,9 +43,23 @@ async function loadStock(code) {
   const title = document.getElementById("chartTitle");
   const btn = document.getElementById("loadBtn");
 
-  code = (code || "").trim();
-  if (!code) return;
-
+  const request = ++stockRequest;
+  const reading = document.getElementById("lastReading");
+  const canvas = document.getElementById("ratioChart");
+  canvas.hidden = true;
+  code = (code || "").normalize("NFKC").trim().toUpperCase();
+  if (ratioChart) {
+    ratioChart.destroy();
+    ratioChart = null;
+  }
+  reading.textContent = "";
+  title.textContent = "三大法人持股比重";
+  if (!/^[0-9A-Z]{4,6}$/.test(code)) {
+    status.textContent = "請輸入 4 至 6 碼的股票代號，例如 0050 或 00632R。";
+    btn.disabled = false;
+    return;
+  }
+  document.getElementById("stockInput").value = code;
   btn.disabled = true;
   status.textContent = `載入 ${code}...`;
 
@@ -54,14 +70,16 @@ async function loadStock(code) {
 
   try {
     const data = await fetchJson(`data/timeseries/${code}.json`);
+    if (request !== stockRequest) return;
     if (!data.length) {
       status.textContent = `找不到 ${code} 資料`;
       btn.disabled = false;
       return;
     }
 
-    const name = data[0].name || "";
-    const market = data[0].market || "";
+    const last = data[data.length - 1];
+    const name = last.name || "";
+    const market = last.market || "";
     title.textContent = `${code} ${name}（${market}）`;
 
     const labels = data.map((d) => d.date);
@@ -84,7 +102,7 @@ async function loadStock(code) {
     }
     if (showTrust) {
       datasets.push({
-        label: "投信%",
+        label: "投信估計%",
         data: trustRatio,
         borderColor: "#4ecdc4",
         borderWidth: 2,
@@ -94,7 +112,7 @@ async function loadStock(code) {
     }
     if (showDealer) {
       datasets.push({
-        label: "自營商%",
+        label: "自營商估計%",
         data: dealerRatio,
         borderColor: "#ffe66d",
         borderWidth: 2,
@@ -104,7 +122,7 @@ async function loadStock(code) {
     }
     if (showTotal) {
       datasets.push({
-        label: "三法人合計%",
+        label: "三法人合計估計%",
         data: totalRatio,
         borderColor: "#a55eea",
         borderWidth: 3,
@@ -113,10 +131,20 @@ async function loadStock(code) {
       });
     }
 
-    const ctx = document.getElementById("ratioChart").getContext("2d");
-    if (ratioChart) {
-      ratioChart.destroy();
+    const pct = value => Number.isFinite(value) ? value.toFixed(2) + "%" : "無資料";
+    status.textContent = `${code} · ${last.date} · 三法人合計估計 ${pct(last.three_inst_ratio)}`;
+    reading.textContent = `外資 ${pct(last.foreign_ratio)}　投信估計 ${pct(last.trust_ratio)}　自營商估計 ${pct(last.dealer_ratio)}`;
+    if ([last.trust_ratio, last.dealer_ratio, last.three_inst_ratio].some(v => v < 0 || v > 100)) {
+      reading.textContent += "　推估超出持股範圍，請先核對基準點。";
     }
+    if (typeof Chart === "undefined") {
+      reading.textContent += "　無法載入圖表，仍可查看最新數值。";
+      return;
+    }
+    const log = useLogScale && datasets.every(d => d.data.every(v => v > 0));
+    if (useLogScale && !log) reading.textContent += "　含非正值，改用線性刻度。";
+    canvas.hidden = false;
+    const ctx = canvas.getContext("2d");
 
     ratioChart = new Chart(ctx, {
       type: "line",
@@ -130,11 +158,11 @@ async function loadStock(code) {
             grid: { color: "rgba(255,255,255,0.05)" },
           },
           y: {
-            type: useLogScale ? "logarithmic" : "linear",
+            type: log ? "logarithmic" : "linear",
             title: { display: true, text: "持股比重 (%)", color: "#8b8b9e" },
             ticks: { color: "#8b8b9e" },
             grid: { color: "rgba(255,255,255,0.05)" },
-            min: 0,
+            beginAtZero: !log,
           },
         },
         plugins: {
@@ -143,13 +171,13 @@ async function loadStock(code) {
       },
     });
 
-    const last = data[data.length - 1];
-    status.textContent = `${last.date} | 三大法人 ${formatPct(last.three_inst_ratio)}%`;
   } catch (err) {
-    console.error(err);
-    status.textContent = `載入失敗：${err.message}`;
+    if (request !== stockRequest) return;
+    status.textContent = err.message === "HTTP 404"
+      ? `找不到 ${code}，請確認代號或從排名選取。`
+      : `${code} 載入失敗，請稍後重試。`;
   } finally {
-    btn.disabled = false;
+    if (request === stockRequest) btn.disabled = false;
   }
 }
 
@@ -159,23 +187,31 @@ function applyMarketFilter(rows) {
   return rows.filter((row) => marketFilter === "ALL" || row.market === marketFilter);
 }
 
-function bindRowClick(tr, code) {
+function bindRowClick(tr, row) {
+  const button = document.createElement("button");
+  button.type = "button";
+  button.className = "badge";
+  button.textContent = row.code;
+  button.setAttribute("aria-label", `查看 ${row.code} ${row.name || ""} 持股比重`);
+  tr.cells[1].append(button, row.name || "");
+  tr.cells[2].textContent = row.market || "";
   tr.addEventListener("click", () => {
-    document.getElementById("stockInput").value = code;
-    loadStock(code);
+    loadStock(row.code);
+    document.getElementById("chartTitle").focus();
   });
 }
 
 async function loadRanking() {
+  const request = ++rankingRequest;
   if (currentMetric === "netbuy") {
-    await loadNetbuyRanking();
+    await loadNetbuyRanking(request);
   } else {
-    await loadChangeRanking();
+    await loadChangeRanking(request);
   }
 }
 
 // 三大法人 N 日買賣超排行（官方日買賣超加總，單位：張，可對照富邦驗證）
-async function loadNetbuyRanking() {
+async function loadNetbuyRanking(request) {
   const head = document.getElementById("rankHead");
   const tbody = document.querySelector("#rankTable tbody");
   const title = document.getElementById("rankTitle");
@@ -190,6 +226,7 @@ async function loadNetbuyRanking() {
     const payload = await fetchJson(
       `data/top_three_inst_netbuy_${currentWindow}_${currentSide}.json`
     );
+    if (request !== rankingRequest) return;
     const rows = payload.data || [];
     const range = payload.date_range
       ? `${payload.date_range.start} ~ ${payload.date_range.end}`
@@ -209,24 +246,25 @@ async function loadNetbuyRanking() {
       const tr = document.createElement("tr");
       tr.innerHTML = `
         <td>${idx + 1}</td>
-        <td><span class="badge">${row.code}</span>${row.name || ""}</td>
-        <td>${row.market || ""}</td>
+        <td></td>
+        <td></td>
         <td class="${netClass(row.foreign)}">${signedNumber(row.foreign)}</td>
         <td class="${netClass(row.trust)}">${signedNumber(row.trust)}</td>
         <td class="${netClass(row.dealer)}">${signedNumber(row.dealer)}</td>
         <td class="${netClass(row.total)}"><strong>${signedNumber(row.total)}</strong></td>
       `;
-      bindRowClick(tr, row.code);
+      bindRowClick(tr, row);
       tbody.appendChild(tr);
     });
   } catch (err) {
+    if (request !== rankingRequest) return;
     console.error(err);
     tbody.innerHTML = `<tr><td colspan='7'>載入失敗：${err.message}</td></tr>`;
   }
 }
 
 // 三大法人持股比重變化排行（投信/自營為模型估計值，僅供研究）
-async function loadChangeRanking() {
+async function loadChangeRanking(request) {
   const head = document.getElementById("rankHead");
   const tbody = document.querySelector("#rankTable tbody");
   const title = document.getElementById("rankTitle");
@@ -243,6 +281,7 @@ async function loadChangeRanking() {
     const list = await fetchJson(
       `data/top_three_inst_change_${currentWindow}_${currentSide}.json`
     );
+    if (request !== rankingRequest) return;
     const filtered = applyMarketFilter(list);
     tbody.innerHTML = "";
     if (!filtered.length) {
@@ -253,15 +292,16 @@ async function loadChangeRanking() {
       const tr = document.createElement("tr");
       tr.innerHTML = `
         <td>${idx + 1}</td>
-        <td><span class="badge">${row.code}</span>${row.name || ""}</td>
-        <td>${row.market || ""}</td>
+        <td></td>
+        <td></td>
         <td>${formatPct(row.three_inst_ratio)}</td>
         <td class="${netClass(row.change)}">${row.change >= 0 ? "+" : ""}${formatPct(row.change)}</td>
       `;
-      bindRowClick(tr, row.code);
+      bindRowClick(tr, row);
       tbody.appendChild(tr);
     });
   } catch (err) {
+    if (request !== rankingRequest) return;
     console.error(err);
     tbody.innerHTML = `<tr><td colspan='5'>載入失敗：${err.message}</td></tr>`;
   }
@@ -569,7 +609,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   btn.addEventListener("click", () => loadStock(input.value));
   input.addEventListener("keyup", (e) => {
-    if (e.key === "Enter") loadStock(input.value);
+    if (e.key === "Enter" && !e.isComposing) loadStock(input.value);
   });
 
   marketSel.addEventListener("change", () => {

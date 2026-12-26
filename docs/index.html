@@ -14,7 +14,7 @@
   <!-- 頂部導航 -->
   <header class="header">
     <div class="header-content">
-      <h1>📊 台股法人籌碼追蹤</h1>
+      <h1>台股法人籌碼追蹤</h1>
       <p class="header-subtitle">整合三大法人持股 + 券商分點主力進出</p>
     </div>
     <nav class="main-nav">
@@ -28,14 +28,14 @@
     <div class="card">
       <h2>🏛️ 三大法人持股比例追蹤</h2>
       <p class="subtitle">
-        資料來源：TWSE / TPEX 官方盤後資料。投信與自營商持股為模型估計值，僅供研究使用。
+        資料來源：TWSE / TPEX 官方盤後資料。投信與自營商欄位由淨買賣累計推估，未校正時可能為負值，不代表實際持股。
       </p>
       <div class="controls">
-        <div class="control-block">
+        <div class="control-block stock-lookup">
           <label for="stockInput">股票代碼：</label>
-          <input id="stockInput" type="text" placeholder="2330">
+          <input id="stockInput" type="text" placeholder="2330" maxlength="16" autocomplete="off" aria-describedby="statusText">
           <button id="loadBtn">載入</button>
-          <span id="statusText" class="subtitle"></span>
+          <span id="statusText" class="subtitle" role="status"></span>
         </div>
         <div class="control-block">
           <label for="marketFilter">市場：</label>
@@ -84,7 +84,8 @@
     <div class="row">
       <div class="col chart-col">
         <div class="card">
-          <h3 id="chartTitle">2330 三大法人持股比重</h3>
+          <h3 id="chartTitle" tabindex="-1">三大法人持股比重</h3>
+          <p class="subtitle" id="lastReading"></p>
           <canvas id="ratioChart" height="280"></canvas>
         </div>
       </div>
@@ -197,7 +198,7 @@
   </section>
 
   <footer class="footer">
-    <p>資料每日自動更新 | GitHub: <a href="https://github.com/voidful/tw-institutional-stocker"
+    <p>依交易日更新，請核對個股資料日期 | GitHub: <a href="https://github.com/voidful/tw-institutional-stocker"
         target="_blank">tw-institutional-stocker</a></p>
   </footer>
 
