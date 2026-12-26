@@ -26,6 +26,9 @@ def build_snapshot(directory=Path("docs/data")):
             if type(value) not in (float, int) or not math.isfinite(value):
                 raise ValueError(f"{path}: missing or nonfinite {key}")
             record[key] = value
+        # A cumulative net flow can be negative without an initial balance.
+        # Preserve the estimates so downstream checks can compare to the series.
+        record["out_of_range"] = [key for key in RATIOS if not 0 <= record[key] <= 100]
         rows.append(record)
     if not rows:
         raise ValueError(f"No timeseries found under {directory}")

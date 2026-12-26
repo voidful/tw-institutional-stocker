@@ -51,11 +51,26 @@ class SnapshotTests(unittest.TestCase):
             rows = json.loads(output.read_text())
             self.assertEqual(rows[0]["code"], "0050")
             self.assertEqual(rows[0]["date"], newest["date"])
+            self.assertEqual(rows[0]["out_of_range"], [])
             for bad in ([], [{"date": "2026-12-23"}], [dict(newest, foreign_ratio=float("nan"))]):
                 src.write_text(json.dumps(bad))
                 with self.assertRaises(ValueError):
                     build_snapshot(tmp)
                 self.assertEqual(json.loads(output.read_text()), rows)
+
+
+    def test_snapshot_flags_suspect_ratios_without_clipping(self):
+        with TemporaryDirectory() as tmp:
+            folder = Path(tmp) / "timeseries"
+            folder.mkdir()
+            raw = {"date": "2026-12-24", "foreign_ratio": 100, "dealer_ratio": 0,
+                   "trust_ratio": -0.001, "three_inst_ratio": 105}
+            (folder / "2000.json").write_text(json.dumps([raw]))
+            build_snapshot(tmp)
+            row, = json.loads((Path(tmp) / "stock_three_inst_latest.json").read_text())
+            self.assertEqual(row["out_of_range"], ["trust_ratio", "three_inst_ratio"])
+            for key in RATIOS:
+                self.assertEqual(row[key], raw[key])
 
 
 class BaselineTests(unittest.TestCase):

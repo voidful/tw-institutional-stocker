@@ -57,6 +57,18 @@
 
 `docs/data/stock_three_inst_latest.json` 在驗證通過後由各檔時序重建。每筆的 `date` 是該檔最後一筆紀錄，不同股票可能不同日。投信、自營商及合計比重含推估值。重建快照不會補抓新行情。
 
+快照的 `out_of_range` 陣列列出小於 0 或大於 100 的比例欄位名稱。持股基準點缺漏時，累計淨流量可能為負。資料保留原始推估，未截斷為 0 或 100。空陣列只代表比率落在範圍內，仍須核對資料來源與基準。時序檔沿用原本格式。
+
+```python
+import json
+from pathlib import Path
+
+rows = json.loads(Path("docs/data/stock_three_inst_latest.json").read_text(encoding="utf-8"))
+for row in rows:
+    if "three_inst_ratio" in row["out_of_range"]:
+        print(row["code"], row["date"], row["three_inst_ratio"])
+```
+
 ```bash
 python build_stock_three_inst_latest.py
 python -m unittest discover -s tests

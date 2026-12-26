@@ -134,7 +134,7 @@ async function loadStock(code) {
     const pct = value => Number.isFinite(value) ? value.toFixed(2) + "%" : "無資料";
     status.textContent = `${code} · ${last.date} · 三法人合計估計 ${pct(last.three_inst_ratio)}`;
     reading.textContent = `外資 ${pct(last.foreign_ratio)}　投信估計 ${pct(last.trust_ratio)}　自營商估計 ${pct(last.dealer_ratio)}`;
-    if ([last.trust_ratio, last.dealer_ratio, last.three_inst_ratio].some(v => v < 0 || v > 100)) {
+    if ([last.foreign_ratio, last.trust_ratio, last.dealer_ratio, last.three_inst_ratio].some(v => v < 0 || v > 100)) {
       reading.textContent += "　推估超出持股範圍，請先核對基準點。";
     }
     if (typeof Chart === "undefined") {
@@ -195,6 +195,10 @@ function bindRowClick(tr, row) {
   button.setAttribute("aria-label", `查看 ${row.code} ${row.name || ""} 持股比重`);
   tr.cells[1].append(button, row.name || "");
   tr.cells[2].textContent = row.market || "";
+  const labels = document.querySelectorAll("#rankHead th");
+  for (let i = 3; i < tr.cells.length; i++) {
+    tr.cells[i].dataset.field = labels[i].textContent;
+  }
   tr.addEventListener("click", () => {
     loadStock(row.code);
     document.getElementById("chartTitle").focus();
@@ -272,9 +276,9 @@ async function loadChangeRanking(request) {
 
   title.textContent = "📊 三大法人持股比重變化排名";
   head.innerHTML =
-    "<tr><th>#</th><th>股票</th><th>市場</th><th>持股%</th><th>ΔChange</th></tr>";
+    "<tr><th>#</th><th>股票</th><th>市場</th><th>合計估計 %</th><th>變化（百分點）</th></tr>";
   subtitle.textContent =
-    "按選定視窗之三大法人合計持股比重變化排序（投信／自營為模型估計值，僅供研究）";
+    "依合計估計值的變化排序。超界表示合計低於 0% 或高於 100%，請核對基準點。";
   tbody.innerHTML = "<tr><td colspan='5'>載入中...</td></tr>";
 
   try {
@@ -294,9 +298,12 @@ async function loadChangeRanking(request) {
         <td>${idx + 1}</td>
         <td></td>
         <td></td>
-        <td>${formatPct(row.three_inst_ratio)}</td>
-        <td class="${netClass(row.change)}">${row.change >= 0 ? "+" : ""}${formatPct(row.change)}</td>
+        <td></td>
+        <td class="${netClass(row.change)}">${Number.isFinite(row.change) ? (row.change >= 0 ? "+" : "") + formatPct(row.change) : "—"}</td>
       `;
+      const ratio = row.three_inst_ratio;
+      const outside = ratio < 0 || ratio > 100;
+      tr.cells[3].textContent = Number.isFinite(ratio) ? formatPct(ratio) + (outside ? " · 超界" : "") : "—";
       bindRowClick(tr, row);
       tbody.appendChild(tr);
     });
