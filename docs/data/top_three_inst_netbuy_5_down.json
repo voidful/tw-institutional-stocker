@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-29T05:37:11.688129+08:00",
+  "updated": "2026-12-30T02:49:04.885801+08:00",
   "metric": "net_buy_sell",
   "window": 5,
   "unit": "張",
   "side": "down",
   "trading_days": 5,
   "date_range": {
-    "start": "2026-12-21",
-    "end": "2026-12-28"
+    "start": "2026-12-22",
+    "end": "2026-12-29"
   },
   "data": [
     {
@@ -15,31 +15,31 @@
       "code": "00406A",
       "name": "主動中信台灣收益",
       "market": "TWSE",
-      "foreign": -159895,
+      "foreign": -67272,
       "trust": 0,
-      "dealer": -1728457,
-      "total": -1888352,
+      "dealer": -1551716,
+      "total": -1618988,
       "shares": {
-        "foreign": -159894885,
+        "foreign": -67271684,
         "trust": 0,
-        "dealer": -1728457241,
-        "total": -1888352126
+        "dealer": -1551716211,
+        "total": -1618987895
       }
     },
     {
       "rank": 2,
-      "code": "00632R",
-      "name": "元大台灣50反1",
+      "code": "009816",
+      "name": "凱基台灣TOP50",
       "market": "TWSE",
-      "foreign": -10235,
+      "foreign": -6378,
       "trust": 0,
-      "dealer": -248308,
-      "total": -258544,
+      "dealer": -110108,
+      "total": -116486,
       "shares": {
-        "foreign": -10235301,
+        "foreign": -6377639,
         "trust": 0,
-        "dealer": -248308484,
-        "total": -258543785
+        "dealer": -110108478,
+        "total": -116486117
       }
     },
     {
@@ -47,159 +47,159 @@
       "code": "2891",
       "name": "中信金",
       "market": "TWSE",
-      "foreign": 505337,
-      "trust": -639261,
-      "dealer": 5030,
-      "total": -128894,
+      "foreign": 407539,
+      "trust": -520543,
+      "dealer": 3660,
+      "total": -109344,
       "shares": {
-        "foreign": 505336896,
-        "trust": -639261203,
-        "dealer": 5030039,
-        "total": -128894268
+        "foreign": 407538727,
+        "trust": -520542857,
+        "dealer": 3659997,
+        "total": -109344133
       }
     },
     {
       "rank": 4,
-      "code": "009816",
-      "name": "凱基台灣TOP50",
+      "code": "00685L",
+      "name": "群益臺灣加權正2",
       "market": "TWSE",
-      "foreign": -4099,
+      "foreign": -6442,
       "trust": 0,
-      "dealer": -109099,
-      "total": -113198,
+      "dealer": -71709,
+      "total": -78151,
       "shares": {
-        "foreign": -4098823,
+        "foreign": -6441526,
         "trust": 0,
-        "dealer": -109099392,
-        "total": -113198215
+        "dealer": -71709387,
+        "total": -78150913
       }
     },
     {
       "rank": 5,
-      "code": "2890",
-      "name": "永豐金",
+      "code": "0056",
+      "name": "元大高股息",
       "market": "TWSE",
-      "foreign": 56030,
-      "trust": -139860,
-      "dealer": 3388,
-      "total": -80442,
+      "foreign": -6166,
+      "trust": 1542,
+      "dealer": -64145,
+      "total": -68769,
       "shares": {
-        "foreign": 56029863,
-        "trust": -139860374,
-        "dealer": 3388090,
-        "total": -80442421
+        "foreign": -6166482,
+        "trust": 1542000,
+        "dealer": -64144542,
+        "total": -68769024
       }
     },
     {
       "rank": 6,
-      "code": "0056",
-      "name": "元大高股息",
+      "code": "0050",
+      "name": "元大台灣50",
       "market": "TWSE",
-      "foreign": -6362,
-      "trust": 1497,
-      "dealer": -71903,
-      "total": -76768,
+      "foreign": -52083,
+      "trust": 13108,
+      "dealer": -28767,
+      "total": -67742,
       "shares": {
-        "foreign": -6361707,
-        "trust": 1497000,
-        "dealer": -71903222,
-        "total": -76767929
+        "foreign": -52083289,
+        "trust": 13108000,
+        "dealer": -28766530,
+        "total": -67741819
       }
     },
     {
       "rank": 7,
-      "code": "00878",
-      "name": "國泰永續高股息",
+      "code": "2890",
+      "name": "永豐金",
       "market": "TWSE",
-      "foreign": 5762,
-      "trust": -500,
-      "dealer": -62560,
-      "total": -57298,
+      "foreign": 36584,
+      "trust": -99631,
+      "dealer": 1601,
+      "total": -61446,
       "shares": {
-        "foreign": 5761947,
-        "trust": -500000,
-        "dealer": -62560446,
-        "total": -57298499
+        "foreign": 36583987,
+        "trust": -99630549,
+        "dealer": 1600643,
+        "total": -61445919
       }
     },
     {
       "rank": 8,
-      "code": "2886",
-      "name": "兆豐金",
+      "code": "00632R",
+      "name": "元大台灣50反1",
       "market": "TWSE",
-      "foreign": 373516,
-      "trust": -432606,
-      "dealer": 5232,
-      "total": -53858,
+      "foreign": -4843,
+      "trust": 0,
+      "dealer": -56077,
+      "total": -60920,
       "shares": {
-        "foreign": 373516031,
-        "trust": -432605784,
-        "dealer": 5231893,
-        "total": -53857860
+        "foreign": -4842801,
+        "trust": 0,
+        "dealer": -56077118,
+        "total": -60919919
       }
     },
     {
       "rank": 9,
-      "code": "2880",
-      "name": "華南金",
+      "code": "2886",
+      "name": "兆豐金",
       "market": "TWSE",
-      "foreign": 520805,
-      "trust": -574928,
-      "dealer": 2876,
-      "total": -51247,
+      "foreign": 284113,
+      "trust": -341045,
+      "dealer": 1933,
+      "total": -55000,
       "shares": {
-        "foreign": 520804765,
-        "trust": -574927843,
-        "dealer": 2876486,
-        "total": -51246592
+        "foreign": 284112703,
+        "trust": -341045132,
+        "dealer": 1932864,
+        "total": -54999565
       }
     },
     {
       "rank": 10,
-      "code": "0050",
-      "name": "元大台灣50",
+      "code": "00878",
+      "name": "國泰永續高股息",
       "market": "TWSE",
-      "foreign": -48125,
-      "trust": 13108,
-      "dealer": -15734,
-      "total": -50751,
+      "foreign": 9375,
+      "trust": -200,
+      "dealer": -58390,
+      "total": -49215,
       "shares": {
-        "foreign": -48125135,
-        "trust": 13108000,
-        "dealer": -15734264,
-        "total": -50751399
+        "foreign": 9374680,
+        "trust": -200000,
+        "dealer": -58389507,
+        "total": -49214827
       }
     },
     {
       "rank": 11,
-      "code": "2801",
-      "name": "彰銀",
+      "code": "2880",
+      "name": "華南金",
       "market": "TWSE",
-      "foreign": -18813,
-      "trust": -19333,
-      "dealer": 623,
-      "total": -37523,
+      "foreign": 413057,
+      "trust": -453671,
+      "dealer": 79,
+      "total": -40535,
       "shares": {
-        "foreign": -18812891,
-        "trust": -19332700,
-        "dealer": 622904,
-        "total": -37522687
+        "foreign": 413056849,
+        "trust": -453670841,
+        "dealer": 78857,
+        "total": -40535135
       }
     },
     {
       "rank": 12,
-      "code": "00953B",
-      "name": "群益優選非投等債",
+      "code": "2801",
+      "name": "彰銀",
       "market": "TWSE",
-      "foreign": -1125,
-      "trust": 0,
-      "dealer": -33915,
-      "total": -35040,
+      "foreign": -27272,
+      "trust": -8871,
+      "dealer": 205,
+      "total": -35938,
       "shares": {
-        "foreign": -1125030,
-        "trust": 0,
-        "dealer": -33914593,
-        "total": -35039623
+        "foreign": -27272491,
+        "trust": -8870700,
+        "dealer": 205161,
+        "total": -35938030
       }
     },
     {
@@ -207,287 +207,287 @@
       "code": "2845",
       "name": "遠東銀",
       "market": "TWSE",
-      "foreign": 23503,
-      "trust": -54108,
-      "dealer": 238,
-      "total": -30367,
+      "foreign": 16008,
+      "trust": -47182,
+      "dealer": 369,
+      "total": -30805,
       "shares": {
-        "foreign": 23502728,
-        "trust": -54108000,
-        "dealer": 238000,
-        "total": -30367272
+        "foreign": 16008453,
+        "trust": -47182000,
+        "dealer": 369000,
+        "total": -30804547
       }
     },
     {
       "rank": 14,
-      "code": "00985B",
-      "name": "群益ESG投等債0-5",
+      "code": "00953B",
+      "name": "群益優選非投等債",
       "market": "TWSE",
-      "foreign": -10,
+      "foreign": -2183,
       "trust": 0,
-      "dealer": -28915,
-      "total": -28925,
+      "dealer": -28588,
+      "total": -30771,
       "shares": {
-        "foreign": -10000,
+        "foreign": -2183030,
         "trust": 0,
-        "dealer": -28915471,
-        "total": -28925471
+        "dealer": -28588381,
+        "total": -30771411
       }
     },
     {
       "rank": 15,
-      "code": "00407A",
-      "name": "主動凱基台灣",
+      "code": "00631L",
+      "name": "元大台灣50正2",
       "market": "TWSE",
-      "foreign": -12495,
-      "trust": 0,
-      "dealer": -14216,
-      "total": -26711,
+      "foreign": -13787,
+      "trust": -1650,
+      "dealer": -15279,
+      "total": -30716,
       "shares": {
-        "foreign": -12495000,
-        "trust": 0,
-        "dealer": -14215703,
-        "total": -26710703
+        "foreign": -13787431,
+        "trust": -1650000,
+        "dealer": -15278559,
+        "total": -30715990
       }
     },
     {
       "rank": 16,
-      "code": "2105",
-      "name": "正新",
+      "code": "00985B",
+      "name": "群益ESG投等債0-5",
       "market": "TWSE",
-      "foreign": 35688,
-      "trust": -58522,
-      "dealer": -1375,
-      "total": -24209,
+      "foreign": -4324,
+      "trust": 0,
+      "dealer": -22965,
+      "total": -27289,
       "shares": {
-        "foreign": 35687887,
-        "trust": -58521960,
-        "dealer": -1374994,
-        "total": -24209067
+        "foreign": -4324000,
+        "trust": 0,
+        "dealer": -22965174,
+        "total": -27289174
       }
     },
     {
       "rank": 17,
-      "code": "2884",
-      "name": "玉山金",
+      "code": "2610",
+      "name": "華航",
       "market": "TWSE",
-      "foreign": 24850,
-      "trust": -51221,
-      "dealer": 3783,
-      "total": -22588,
+      "foreign": -39177,
+      "trust": 12667,
+      "dealer": 267,
+      "total": -26244,
       "shares": {
-        "foreign": 24849693,
-        "trust": -51220648,
-        "dealer": 3783010,
-        "total": -22587945
+        "foreign": -39176968,
+        "trust": 12666501,
+        "dealer": 266639,
+        "total": -26243828
       }
     },
     {
       "rank": 18,
-      "code": "009828",
-      "name": "中信台日韓PCB",
+      "code": "2892",
+      "name": "第一金",
       "market": "TWSE",
-      "foreign": -9061,
-      "trust": 0,
-      "dealer": -12513,
-      "total": -21574,
+      "foreign": -13329,
+      "trust": -11242,
+      "dealer": -120,
+      "total": -24691,
       "shares": {
-        "foreign": -9061100,
-        "trust": 0,
-        "dealer": -12512761,
-        "total": -21573861
+        "foreign": -13328658,
+        "trust": -11242317,
+        "dealer": -120381,
+        "total": -24691356
       }
     },
     {
       "rank": 19,
-      "code": "2892",
-      "name": "第一金",
+      "code": "00407A",
+      "name": "主動凱基台灣",
       "market": "TWSE",
-      "foreign": -2206,
-      "trust": -20296,
-      "dealer": 943,
-      "total": -21559,
+      "foreign": -11536,
+      "trust": 0,
+      "dealer": -12134,
+      "total": -23671,
       "shares": {
-        "foreign": -2205781,
-        "trust": -20296022,
-        "dealer": 943198,
-        "total": -21558605
+        "foreign": -11536500,
+        "trust": 0,
+        "dealer": -12134267,
+        "total": -23670767
       }
     },
     {
       "rank": 20,
-      "code": "00686R",
-      "name": "群益臺灣加權反1",
+      "code": "2884",
+      "name": "玉山金",
       "market": "TWSE",
-      "foreign": 6,
-      "trust": 0,
-      "dealer": -21224,
-      "total": -21218,
+      "foreign": 11150,
+      "trust": -37380,
+      "dealer": 3339,
+      "total": -22892,
       "shares": {
-        "foreign": 6000,
-        "trust": 0,
-        "dealer": -21223924,
-        "total": -21217924
+        "foreign": 11149687,
+        "trust": -37380360,
+        "dealer": 3339125,
+        "total": -22891548
       }
     },
     {
       "rank": 21,
-      "code": "2313",
-      "name": "華通",
+      "code": "2834",
+      "name": "臺企銀",
       "market": "TWSE",
-      "foreign": -17860,
-      "trust": 3758,
-      "dealer": -3944,
-      "total": -18046,
+      "foreign": -21719,
+      "trust": 4,
+      "dealer": 433,
+      "total": -21281,
       "shares": {
-        "foreign": -17860024,
-        "trust": 3757771,
-        "dealer": -3944199,
-        "total": -18046452
+        "foreign": -21718872,
+        "trust": 4480,
+        "dealer": 433030,
+        "total": -21281362
       }
     },
     {
       "rank": 22,
-      "code": "1802",
-      "name": "台玻",
+      "code": "2105",
+      "name": "正新",
       "market": "TWSE",
-      "foreign": -13508,
-      "trust": 2411,
-      "dealer": -6835,
-      "total": -17933,
+      "foreign": 25355,
+      "trust": -44957,
+      "dealer": -1272,
+      "total": -20874,
       "shares": {
-        "foreign": -13508405,
-        "trust": 2411000,
-        "dealer": -6835494,
-        "total": -17932899
+        "foreign": 25355083,
+        "trust": -44956960,
+        "dealer": -1272279,
+        "total": -20874156
       }
     },
     {
       "rank": 23,
-      "code": "00685L",
-      "name": "群益臺灣加權正2",
+      "code": "2618",
+      "name": "長榮航",
       "market": "TWSE",
-      "foreign": -5906,
-      "trust": 0,
-      "dealer": -11488,
-      "total": -17394,
+      "foreign": 83747,
+      "trust": -105194,
+      "dealer": 1506,
+      "total": -19941,
       "shares": {
-        "foreign": -5906106,
-        "trust": 0,
-        "dealer": -11488174,
-        "total": -17394280
+        "foreign": 83746789,
+        "trust": -105193776,
+        "dealer": 1505964,
+        "total": -19941023
       }
     },
     {
       "rank": 24,
-      "code": "00662",
-      "name": "富邦NASDAQ",
+      "code": "00984D",
+      "name": "主動聯博全球非投",
       "market": "TWSE",
-      "foreign": -1214,
-      "trust": 0,
-      "dealer": -15927,
-      "total": -17141,
+      "foreign": -1131,
+      "trust": 21,
+      "dealer": -17005,
+      "total": -18115,
       "shares": {
-        "foreign": -1214162,
-        "trust": 0,
-        "dealer": -15926556,
-        "total": -17140718
+        "foreign": -1130850,
+        "trust": 21000,
+        "dealer": -17005415,
+        "total": -18115265
       }
     },
     {
       "rank": 25,
-      "code": "00671R",
-      "name": "富邦NASDAQ反1",
+      "code": "6949",
+      "name": "沛爾*-創",
       "market": "TWSE",
-      "foreign": 0,
+      "foreign": -6244,
       "trust": 0,
-      "dealer": -16548,
-      "total": -16548,
+      "dealer": -11221,
+      "total": -17465,
       "shares": {
-        "foreign": 0,
+        "foreign": -6244388,
         "trust": 0,
-        "dealer": -16548231,
-        "total": -16548231
+        "dealer": -11221007,
+        "total": -17465395
       }
     },
     {
       "rank": 26,
-      "code": "2834",
-      "name": "臺企銀",
+      "code": "00662",
+      "name": "富邦NASDAQ",
       "market": "TWSE",
-      "foreign": -16168,
-      "trust": 28,
-      "dealer": 527,
-      "total": -15613,
+      "foreign": -2763,
+      "trust": 0,
+      "dealer": -14350,
+      "total": -17113,
       "shares": {
-        "foreign": -16168235,
-        "trust": 28480,
-        "dealer": 526653,
-        "total": -15613102
+        "foreign": -2763379,
+        "trust": 0,
+        "dealer": -14349849,
+        "total": -17113228
       }
     },
     {
       "rank": 27,
-      "code": "00918",
-      "name": "大華優利高填息30",
+      "code": "009828",
+      "name": "中信台日韓PCB",
       "market": "TWSE",
-      "foreign": 822,
+      "foreign": -1816,
       "trust": 0,
-      "dealer": -16424,
-      "total": -15602,
+      "dealer": -14849,
+      "total": -16666,
       "shares": {
-        "foreign": 822149,
+        "foreign": -1816100,
         "trust": 0,
-        "dealer": -16424128,
-        "total": -15601979
+        "dealer": -14849444,
+        "total": -16665544
       }
     },
     {
       "rank": 28,
-      "code": "00676R",
-      "name": "富邦臺灣加權反1",
+      "code": "00929",
+      "name": "復華台灣科技優息",
       "market": "TWSE",
-      "foreign": -849,
+      "foreign": -1462,
       "trust": 0,
-      "dealer": -14317,
-      "total": -15166,
+      "dealer": -14713,
+      "total": -16175,
       "shares": {
-        "foreign": -849000,
+        "foreign": -1461817,
         "trust": 0,
-        "dealer": -14317214,
-        "total": -15166214
+        "dealer": -14713334,
+        "total": -16175151
       }
     },
     {
       "rank": 29,
-      "code": "6949",
-      "name": "沛爾*-創",
+      "code": "00918",
+      "name": "大華優利高填息30",
       "market": "TWSE",
-      "foreign": -8426,
-      "trust": -1,
-      "dealer": -6528,
-      "total": -14956,
+      "foreign": -3188,
+      "trust": 0,
+      "dealer": -12936,
+      "total": -16124,
       "shares": {
-        "foreign": -8426456,
-        "trust": -936,
-        "dealer": -6528420,
-        "total": -14955812
+        "foreign": -3187715,
+        "trust": 0,
+        "dealer": -12936377,
+        "total": -16124092
       }
     },
     {
       "rank": 30,
-      "code": "00984D",
-      "name": "主動聯博全球非投",
+      "code": "5880",
+      "name": "合庫金",
       "market": "TWSE",
-      "foreign": -167,
-      "trust": 21,
-      "dealer": -14738,
-      "total": -14884,
+      "foreign": -15074,
+      "trust": 258,
+      "dealer": 959,
+      "total": -13858,
       "shares": {
-        "foreign": -166850,
-        "trust": 21000,
-        "dealer": -14738218,
-        "total": -14884068
+        "foreign": -15074432,
+        "trust": 257685,
+        "dealer": 959081,
+        "total": -13857666
       }
     },
     {
@@ -495,2719 +495,2719 @@
       "code": "0053",
       "name": "元大科技市值",
       "market": "TWSE",
-      "foreign": -1029,
+      "foreign": -1010,
       "trust": 0,
-      "dealer": -13802,
-      "total": -14831,
+      "dealer": -11990,
+      "total": -13000,
       "shares": {
-        "foreign": -1029225,
+        "foreign": -1010321,
         "trust": 0,
-        "dealer": -13801964,
-        "total": -14831189
+        "dealer": -11989800,
+        "total": -13000121
       }
     },
     {
       "rank": 32,
-      "code": "00919",
-      "name": "群益台灣精選高息",
+      "code": "00418A",
+      "name": "主動復華台灣新星",
       "market": "TWSE",
-      "foreign": -4739,
+      "foreign": 5837,
       "trust": 0,
-      "dealer": -9780,
-      "total": -14519,
+      "dealer": -18653,
+      "total": -12816,
       "shares": {
-        "foreign": -4738807,
+        "foreign": 5837250,
         "trust": 0,
-        "dealer": -9779705,
-        "total": -14518512
+        "dealer": -18653344,
+        "total": -12816094
       }
     },
     {
       "rank": 33,
-      "code": "00929",
-      "name": "復華台灣科技優息",
-      "market": "TWSE",
-      "foreign": -1023,
+      "code": "00937B",
+      "name": "群益ESG投等債20+",
+      "market": "TPEX",
+      "foreign": -11899,
       "trust": 0,
-      "dealer": -12136,
-      "total": -13158,
+      "dealer": -365,
+      "total": -12265,
       "shares": {
-        "foreign": -1022575,
+        "foreign": -11899463,
         "trust": 0,
-        "dealer": -12135644,
-        "total": -13158219
+        "dealer": -365203,
+        "total": -12264666
       }
     },
     {
       "rank": 34,
-      "code": "2610",
-      "name": "華航",
+      "code": "00671R",
+      "name": "富邦NASDAQ反1",
       "market": "TWSE",
-      "foreign": -28592,
-      "trust": 14976,
-      "dealer": 2412,
-      "total": -11205,
+      "foreign": 0,
+      "trust": 0,
+      "dealer": -10476,
+      "total": -10476,
       "shares": {
-        "foreign": -28592496,
-        "trust": 14975501,
-        "dealer": 2412438,
-        "total": -11204557
+        "foreign": 0,
+        "trust": 0,
+        "dealer": -10475901,
+        "total": -10475901
       }
     },
     {
       "rank": 35,
-      "code": "2409",
-      "name": "友達",
+      "code": "00919",
+      "name": "群益台灣精選高息",
       "market": "TWSE",
-      "foreign": -9846,
-      "trust": -147,
-      "dealer": -1077,
-      "total": -11071,
+      "foreign": -2403,
+      "trust": 0,
+      "dealer": -7813,
+      "total": -10216,
       "shares": {
-        "foreign": -9846487,
-        "trust": -147132,
-        "dealer": -1077010,
-        "total": -11070629
+        "foreign": -2403283,
+        "trust": 0,
+        "dealer": -7813216,
+        "total": -10216499
       }
     },
     {
       "rank": 36,
-      "code": "2618",
-      "name": "長榮航",
+      "code": "1102",
+      "name": "亞泥",
       "market": "TWSE",
-      "foreign": 111591,
-      "trust": -127105,
-      "dealer": 4869,
-      "total": -10644,
+      "foreign": -5851,
+      "trust": -4129,
+      "dealer": 504,
+      "total": -9476,
       "shares": {
-        "foreign": 111591081,
-        "trust": -127104776,
-        "dealer": 4869327,
-        "total": -10644368
+        "foreign": -5851330,
+        "trust": -4128823,
+        "dealer": 504390,
+        "total": -9475763
       }
     },
     {
       "rank": 37,
-      "code": "009826",
-      "name": "貝萊德世界股票",
+      "code": "00891",
+      "name": "中信關鍵半導體",
       "market": "TWSE",
-      "foreign": 18,
-      "trust": 1805,
-      "dealer": -12192,
-      "total": -10369,
+      "foreign": -5044,
+      "trust": 0,
+      "dealer": -3957,
+      "total": -9001,
       "shares": {
-        "foreign": 17551,
-        "trust": 1805000,
-        "dealer": -12191541,
-        "total": -10368990
+        "foreign": -5044334,
+        "trust": 0,
+        "dealer": -3956775,
+        "total": -9001109
       }
     },
     {
       "rank": 38,
-      "code": "4526",
-      "name": "東台",
+      "code": "2881",
+      "name": "富邦金",
       "market": "TWSE",
-      "foreign": -9951,
-      "trust": 0,
-      "dealer": -163,
-      "total": -10115,
+      "foreign": 29130,
+      "trust": -39504,
+      "dealer": 1485,
+      "total": -8889,
       "shares": {
-        "foreign": -9951289,
-        "trust": 0,
-        "dealer": -163495,
-        "total": -10114784
+        "foreign": 29129719,
+        "trust": -39503502,
+        "dealer": 1484648,
+        "total": -8889135
       }
     },
     {
       "rank": 39,
-      "code": "1815",
-      "name": "富喬",
-      "market": "TPEX",
-      "foreign": 7054,
-      "trust": -16299,
-      "dealer": -804,
-      "total": -10049,
+      "code": "00885",
+      "name": "富邦越南",
+      "market": "TWSE",
+      "foreign": -646,
+      "trust": 0,
+      "dealer": -7394,
+      "total": -8040,
       "shares": {
-        "foreign": 7054223,
-        "trust": -16299003,
-        "dealer": -804233,
-        "total": -10049013
+        "foreign": -645900,
+        "trust": 0,
+        "dealer": -7394497,
+        "total": -8040397
       }
     },
     {
       "rank": 40,
-      "code": "00673R",
-      "name": "期元大S&P原油反1",
+      "code": "00680L",
+      "name": "元大美債20正2",
       "market": "TWSE",
-      "foreign": -5,
-      "trust": 0,
-      "dealer": -9888,
-      "total": -9893,
+      "foreign": -1648,
+      "trust": 330,
+      "dealer": -6260,
+      "total": -7578,
       "shares": {
-        "foreign": -5000,
-        "trust": 0,
-        "dealer": -9887636,
-        "total": -9892636
+        "foreign": -1648000,
+        "trust": 330000,
+        "dealer": -6259838,
+        "total": -7577838
       }
     },
     {
       "rank": 41,
-      "code": "2881",
-      "name": "富邦金",
-      "market": "TWSE",
-      "foreign": 36695,
-      "trust": -48171,
-      "dealer": 1655,
-      "total": -9822,
+      "code": "1815",
+      "name": "富喬",
+      "market": "TPEX",
+      "foreign": 7873,
+      "trust": -14143,
+      "dealer": -482,
+      "total": -6752,
       "shares": {
-        "foreign": 36694613,
-        "trust": -48171312,
-        "dealer": 1655197,
-        "total": -9821502
+        "foreign": 7872983,
+        "trust": -14143003,
+        "dealer": -482226,
+        "total": -6752246
       }
     },
     {
       "rank": 42,
-      "code": "5880",
-      "name": "合庫金",
+      "code": "2903",
+      "name": "遠百",
       "market": "TWSE",
-      "foreign": -11111,
-      "trust": 299,
-      "dealer": 1090,
-      "total": -9723,
+      "foreign": 6957,
+      "trust": -13774,
+      "dealer": 81,
+      "total": -6736,
       "shares": {
-        "foreign": -11110896,
-        "trust": 298683,
-        "dealer": 1089521,
-        "total": -9722692
+        "foreign": 6956783,
+        "trust": -13774000,
+        "dealer": 81000,
+        "total": -6736217
       }
     },
     {
       "rank": 43,
-      "code": "00664R",
-      "name": "國泰臺灣加權反1",
+      "code": "00865B",
+      "name": "國泰US短期公債",
       "market": "TWSE",
-      "foreign": -100,
-      "trust": 0,
-      "dealer": -9282,
-      "total": -9382,
+      "foreign": -1323,
+      "trust": 113,
+      "dealer": -5516,
+      "total": -6726,
       "shares": {
-        "foreign": -100001,
-        "trust": 0,
-        "dealer": -9282264,
-        "total": -9382265
+        "foreign": -1323000,
+        "trust": 113000,
+        "dealer": -5515594,
+        "total": -6725594
       }
     },
     {
       "rank": 44,
-      "code": "00875",
-      "name": "國泰網路資安",
+      "code": "00927",
+      "name": "群益半導體收益",
       "market": "TWSE",
-      "foreign": -1245,
+      "foreign": 5520,
       "trust": 0,
-      "dealer": -7272,
-      "total": -8517,
+      "dealer": -12037,
+      "total": -6516,
       "shares": {
-        "foreign": -1244867,
+        "foreign": 5520500,
         "trust": 0,
-        "dealer": -7271753,
-        "total": -8516620
+        "dealer": -12036575,
+        "total": -6516075
       }
     },
     {
       "rank": 45,
-      "code": "00891",
-      "name": "中信關鍵半導體",
+      "code": "8422",
+      "name": "可寧衛*",
       "market": "TWSE",
-      "foreign": -5308,
-      "trust": 0,
-      "dealer": -3202,
-      "total": -8511,
+      "foreign": -212,
+      "trust": -6254,
+      "dealer": -49,
+      "total": -6515,
       "shares": {
-        "foreign": -5308359,
-        "trust": 0,
-        "dealer": -3202210,
-        "total": -8510569
+        "foreign": -211763,
+        "trust": -6254000,
+        "dealer": -49000,
+        "total": -6514763
       }
     },
     {
       "rank": 46,
-      "code": "00411A",
-      "name": "主動統一前沿科技",
-      "market": "TPEX",
-      "foreign": -2886,
+      "code": "00982A",
+      "name": "主動群益台灣強棒",
+      "market": "TWSE",
+      "foreign": 124,
       "trust": 0,
-      "dealer": -5204,
-      "total": -8090,
+      "dealer": -6350,
+      "total": -6227,
       "shares": {
-        "foreign": -2886026,
+        "foreign": 123756,
         "trust": 0,
-        "dealer": -5203655,
-        "total": -8089681
+        "dealer": -6350332,
+        "total": -6226576
       }
     },
     {
       "rank": 47,
-      "code": "00764B",
-      "name": "群益25年美債",
-      "market": "TPEX",
-      "foreign": -556,
+      "code": "2485",
+      "name": "兆赫",
+      "market": "TWSE",
+      "foreign": -4493,
       "trust": 0,
-      "dealer": -6936,
-      "total": -7492,
+      "dealer": -1732,
+      "total": -6225,
       "shares": {
-        "foreign": -556000,
+        "foreign": -4492770,
         "trust": 0,
-        "dealer": -6935588,
-        "total": -7491588
+        "dealer": -1732207,
+        "total": -6224977
       }
     },
     {
       "rank": 48,
-      "code": "00982A",
-      "name": "主動群益台灣強棒",
-      "market": "TWSE",
-      "foreign": 630,
+      "code": "00411A",
+      "name": "主動統一前沿科技",
+      "market": "TPEX",
+      "foreign": -2975,
       "trust": 0,
-      "dealer": -8052,
-      "total": -7422,
+      "dealer": -3105,
+      "total": -6080,
       "shares": {
-        "foreign": 629849,
+        "foreign": -2975225,
         "trust": 0,
-        "dealer": -8051850,
-        "total": -7422001
+        "dealer": -3105250,
+        "total": -6080475
       }
     },
     {
       "rank": 49,
-      "code": "4916",
-      "name": "事欣科",
+      "code": "2889",
+      "name": "國票金",
       "market": "TWSE",
-      "foreign": -6887,
-      "trust": 0,
-      "dealer": -440,
-      "total": -7326,
+      "foreign": -5663,
+      "trust": 12,
+      "dealer": -50,
+      "total": -5701,
       "shares": {
-        "foreign": -6886619,
-        "trust": 0,
-        "dealer": -439785,
-        "total": -7326404
+        "foreign": -5663165,
+        "trust": 12000,
+        "dealer": -49922,
+        "total": -5701087
       }
     },
     {
       "rank": 50,
-      "code": "2355",
-      "name": "敬鵬",
+      "code": "2897",
+      "name": "王道銀行",
       "market": "TWSE",
-      "foreign": -6647,
-      "trust": 1090,
-      "dealer": -1649,
-      "total": -7206,
+      "foreign": -5591,
+      "trust": 6,
+      "dealer": 31,
+      "total": -5554,
       "shares": {
-        "foreign": -6647074,
-        "trust": 1090000,
-        "dealer": -1649372,
-        "total": -7206446
+        "foreign": -5591108,
+        "trust": 6000,
+        "dealer": 30963,
+        "total": -5554145
       }
     },
     {
       "rank": 51,
-      "code": "3105",
-      "name": "穩懋",
-      "market": "TPEX",
-      "foreign": -9261,
-      "trust": 1517,
-      "dealer": 539,
-      "total": -7205,
+      "code": "4904",
+      "name": "遠傳",
+      "market": "TWSE",
+      "foreign": 15998,
+      "trust": -22503,
+      "dealer": 985,
+      "total": -5520,
       "shares": {
-        "foreign": -9261427,
-        "trust": 1516847,
-        "dealer": 539291,
-        "total": -7205289
+        "foreign": 15997717,
+        "trust": -22502528,
+        "dealer": 984849,
+        "total": -5519962
       }
     },
     {
       "rank": 52,
-      "code": "3715",
-      "name": "定穎投控",
+      "code": "4915",
+      "name": "致伸",
       "market": "TWSE",
-      "foreign": -6801,
-      "trust": 0,
-      "dealer": -326,
-      "total": -7127,
+      "foreign": 22913,
+      "trust": -28370,
+      "dealer": 5,
+      "total": -5452,
       "shares": {
-        "foreign": -6800608,
-        "trust": 0,
-        "dealer": -326405,
-        "total": -7127013
+        "foreign": 22913491,
+        "trust": -28370000,
+        "dealer": 4693,
+        "total": -5451816
       }
     },
     {
       "rank": 53,
-      "code": "00992A",
-      "name": "主動群益科技創新",
+      "code": "00401A",
+      "name": "主動摩根台灣鑫收",
       "market": "TWSE",
-      "foreign": 7004,
+      "foreign": -831,
       "trust": 0,
-      "dealer": -13879,
-      "total": -6875,
+      "dealer": -4566,
+      "total": -5396,
       "shares": {
-        "foreign": 7004000,
+        "foreign": -830550,
         "trust": 0,
-        "dealer": -13878583,
-        "total": -6874583
+        "dealer": -4565579,
+        "total": -5396129
       }
     },
     {
       "rank": 54,
-      "code": "2303",
-      "name": "聯電",
+      "code": "00875",
+      "name": "國泰網路資安",
       "market": "TWSE",
-      "foreign": -77123,
-      "trust": 66840,
-      "dealer": 3588,
-      "total": -6695,
+      "foreign": 609,
+      "trust": 0,
+      "dealer": -5984,
+      "total": -5375,
       "shares": {
-        "foreign": -77123085,
-        "trust": 66840041,
-        "dealer": 3588152,
-        "total": -6694892
+        "foreign": 609017,
+        "trust": 0,
+        "dealer": -5984212,
+        "total": -5375195
       }
     },
     {
       "rank": 55,
-      "code": "2323",
-      "name": "中環",
+      "code": "3711",
+      "name": "日月光投控",
       "market": "TWSE",
-      "foreign": -6141,
-      "trust": 0,
-      "dealer": -99,
-      "total": -6239,
+      "foreign": 1686,
+      "trust": -7074,
+      "dealer": 108,
+      "total": -5281,
       "shares": {
-        "foreign": -6140734,
-        "trust": 0,
-        "dealer": -98740,
-        "total": -6239474
+        "foreign": 1685888,
+        "trust": -7074211,
+        "dealer": 107634,
+        "total": -5280689
       }
     },
     {
       "rank": 56,
-      "code": "00865B",
-      "name": "國泰US短期公債",
-      "market": "TWSE",
-      "foreign": -1005,
-      "trust": 0,
-      "dealer": -5040,
-      "total": -6045,
-      "shares": {
-        "foreign": -1005000,
-        "trust": 0,
-        "dealer": -5040242,
-        "total": -6045242
-      }
-    },
-    {
-      "rank": 57,
-      "code": "00885",
-      "name": "富邦越南",
-      "market": "TWSE",
-      "foreign": -1274,
-      "trust": 0,
-      "dealer": -4699,
-      "total": -5973,
-      "shares": {
-        "foreign": -1273870,
-        "trust": 0,
-        "dealer": -4698735,
-        "total": -5972605
-      }
-    },
-    {
-      "rank": 58,
-      "code": "2408",
-      "name": "南亞科",
-      "market": "TWSE",
-      "foreign": -36879,
-      "trust": 29167,
-      "dealer": 1798,
-      "total": -5913,
-      "shares": {
-        "foreign": -36878718,
-        "trust": 29167271,
-        "dealer": 1798468,
-        "total": -5912979
-      }
-    },
-    {
-      "rank": 59,
-      "code": "006208",
-      "name": "富邦台50",
-      "market": "TWSE",
-      "foreign": -2415,
-      "trust": 0,
-      "dealer": -3217,
-      "total": -5632,
-      "shares": {
-        "foreign": -2414846,
-        "trust": 0,
-        "dealer": -3216985,
-        "total": -5631831
-      }
-    },
-    {
-      "rank": 60,
-      "code": "00415A",
-      "name": "主動群益核心50",
-      "market": "TWSE",
-      "foreign": -4284,
-      "trust": 0,
-      "dealer": -1201,
-      "total": -5485,
-      "shares": {
-        "foreign": -4283700,
-        "trust": 0,
-        "dealer": -1201050,
-        "total": -5484750
-      }
-    },
-    {
-      "rank": 61,
-      "code": "00927",
-      "name": "群益半導體收益",
-      "market": "TWSE",
-      "foreign": 5359,
-      "trust": 0,
-      "dealer": -10719,
-      "total": -5360,
-      "shares": {
-        "foreign": 5359410,
-        "trust": 0,
-        "dealer": -10719167,
-        "total": -5359757
-      }
-    },
-    {
-      "rank": 62,
-      "code": "2485",
-      "name": "兆赫",
-      "market": "TWSE",
-      "foreign": -3486,
-      "trust": 0,
-      "dealer": -1730,
-      "total": -5216,
-      "shares": {
-        "foreign": -3485590,
-        "trust": 0,
-        "dealer": -1730186,
-        "total": -5215776
-      }
-    },
-    {
-      "rank": 63,
-      "code": "1102",
-      "name": "亞泥",
-      "market": "TWSE",
-      "foreign": -588,
-      "trust": -5095,
-      "dealer": 655,
-      "total": -5028,
-      "shares": {
-        "foreign": -587718,
-        "trust": -5095169,
-        "dealer": 655083,
-        "total": -5027804
-      }
-    },
-    {
-      "rank": 64,
-      "code": "4904",
-      "name": "遠傳",
-      "market": "TWSE",
-      "foreign": 13002,
-      "trust": -18994,
-      "dealer": 1008,
-      "total": -4983,
-      "shares": {
-        "foreign": 13002339,
-        "trust": -18993528,
-        "dealer": 1007713,
-        "total": -4983476
-      }
-    },
-    {
-      "rank": 65,
-      "code": "5871",
-      "name": "中租-KY",
-      "market": "TWSE",
-      "foreign": -8160,
-      "trust": 3122,
-      "dealer": 67,
-      "total": -4972,
-      "shares": {
-        "foreign": -8160430,
-        "trust": 3121618,
-        "dealer": 66823,
-        "total": -4971989
-      }
-    },
-    {
-      "rank": 66,
-      "code": "00713",
-      "name": "元大台灣高息低波",
-      "market": "TWSE",
-      "foreign": -217,
-      "trust": 2915,
-      "dealer": -7618,
-      "total": -4920,
-      "shares": {
-        "foreign": -216552,
-        "trust": 2915000,
-        "dealer": -7617998,
-        "total": -4919550
-      }
-    },
-    {
-      "rank": 67,
-      "code": "00881",
-      "name": "國泰台灣科技龍頭",
-      "market": "TWSE",
-      "foreign": 2046,
-      "trust": 0,
-      "dealer": -6794,
-      "total": -4748,
-      "shares": {
-        "foreign": 2046052,
-        "trust": 0,
-        "dealer": -6794100,
-        "total": -4748048
-      }
-    },
-    {
-      "rank": 68,
-      "code": "2897",
-      "name": "王道銀行",
-      "market": "TWSE",
-      "foreign": -4751,
-      "trust": 6,
-      "dealer": 22,
-      "total": -4723,
-      "shares": {
-        "foreign": -4751143,
-        "trust": 6000,
-        "dealer": 21939,
-        "total": -4723204
-      }
-    },
-    {
-      "rank": 69,
-      "code": "00990B",
-      "name": "國泰收益非投等債",
-      "market": "TPEX",
-      "foreign": -3,
-      "trust": 0,
-      "dealer": -4709,
-      "total": -4712,
-      "shares": {
-        "foreign": -3000,
-        "trust": 0,
-        "dealer": -4708600,
-        "total": -4711600
-      }
-    },
-    {
-      "rank": 70,
-      "code": "2889",
-      "name": "國票金",
-      "market": "TWSE",
-      "foreign": -4760,
-      "trust": 16,
-      "dealer": 34,
-      "total": -4710,
-      "shares": {
-        "foreign": -4759820,
-        "trust": 16000,
-        "dealer": 33851,
-        "total": -4709969
-      }
-    },
-    {
-      "rank": 71,
-      "code": "3231",
-      "name": "緯創",
-      "market": "TWSE",
-      "foreign": -2861,
-      "trust": 5835,
-      "dealer": -7675,
-      "total": -4701,
-      "shares": {
-        "foreign": -2860812,
-        "trust": 5834742,
-        "dealer": -7675342,
-        "total": -4701412
-      }
-    },
-    {
-      "rank": 72,
-      "code": "2903",
-      "name": "遠百",
-      "market": "TWSE",
-      "foreign": 10170,
-      "trust": -14947,
-      "dealer": 174,
-      "total": -4603,
-      "shares": {
-        "foreign": 10170342,
-        "trust": -14947000,
-        "dealer": 174000,
-        "total": -4602658
-      }
-    },
-    {
-      "rank": 73,
-      "code": "00401A",
-      "name": "主動摩根台灣鑫收",
-      "market": "TWSE",
-      "foreign": -109,
-      "trust": 0,
-      "dealer": -4384,
-      "total": -4493,
-      "shares": {
-        "foreign": -108800,
-        "trust": 0,
-        "dealer": -4383867,
-        "total": -4492667
-      }
-    },
-    {
-      "rank": 74,
-      "code": "4915",
-      "name": "致伸",
-      "market": "TWSE",
-      "foreign": 23717,
-      "trust": -28214,
-      "dealer": 18,
-      "total": -4479,
-      "shares": {
-        "foreign": 23716959,
-        "trust": -28214000,
-        "dealer": 17831,
-        "total": -4479210
-      }
-    },
-    {
-      "rank": 75,
-      "code": "8070",
-      "name": "長華*",
-      "market": "TWSE",
-      "foreign": -95,
-      "trust": -4433,
-      "dealer": 56,
-      "total": -4472,
-      "shares": {
-        "foreign": -94964,
-        "trust": -4432617,
-        "dealer": 55544,
-        "total": -4472037
-      }
-    },
-    {
-      "rank": 76,
-      "code": "2464",
-      "name": "盟立",
-      "market": "TWSE",
-      "foreign": -7678,
-      "trust": 3324,
-      "dealer": -81,
-      "total": -4435,
-      "shares": {
-        "foreign": -7678036,
-        "trust": 3324000,
-        "dealer": -80639,
-        "total": -4434675
-      }
-    },
-    {
-      "rank": 77,
-      "code": "00955",
-      "name": "中信日本商社",
-      "market": "TPEX",
-      "foreign": -129,
-      "trust": 0,
-      "dealer": -4156,
-      "total": -4285,
-      "shares": {
-        "foreign": -128980,
-        "trust": 0,
-        "dealer": -4156224,
-        "total": -4285204
-      }
-    },
-    {
-      "rank": 78,
-      "code": "4533",
-      "name": "協易機",
-      "market": "TPEX",
-      "foreign": -4069,
-      "trust": 0,
-      "dealer": -214,
-      "total": -4283,
-      "shares": {
-        "foreign": -4068794,
-        "trust": 0,
-        "dealer": -214285,
-        "total": -4283079
-      }
-    },
-    {
-      "rank": 79,
-      "code": "00947",
-      "name": "台新臺灣IC設計",
-      "market": "TWSE",
-      "foreign": 721,
-      "trust": 0,
-      "dealer": -4912,
-      "total": -4191,
-      "shares": {
-        "foreign": 721000,
-        "trust": 0,
-        "dealer": -4911642,
-        "total": -4190642
-      }
-    },
-    {
-      "rank": 80,
-      "code": "2365",
-      "name": "昆盈",
-      "market": "TWSE",
-      "foreign": -4176,
-      "trust": 0,
-      "dealer": -6,
-      "total": -4182,
-      "shares": {
-        "foreign": -4176347,
-        "trust": 0,
-        "dealer": -5621,
-        "total": -4181968
-      }
-    },
-    {
-      "rank": 81,
-      "code": "2449",
-      "name": "京元電子",
-      "market": "TWSE",
-      "foreign": -24337,
-      "trust": 20374,
-      "dealer": -40,
-      "total": -4004,
-      "shares": {
-        "foreign": -24337174,
-        "trust": 20373861,
-        "dealer": -40486,
-        "total": -4003799
-      }
-    },
-    {
-      "rank": 82,
-      "code": "00922",
-      "name": "國泰台灣領袖50",
-      "market": "TWSE",
-      "foreign": -1241,
-      "trust": 0,
-      "dealer": -2540,
-      "total": -3782,
-      "shares": {
-        "foreign": -1241358,
-        "trust": 0,
-        "dealer": -2540142,
-        "total": -3781500
-      }
-    },
-    {
-      "rank": 83,
-      "code": "2633",
-      "name": "台灣高鐵",
-      "market": "TWSE",
-      "foreign": 7307,
-      "trust": -11188,
-      "dealer": 140,
-      "total": -3741,
-      "shares": {
-        "foreign": 7306975,
-        "trust": -11188000,
-        "dealer": 140000,
-        "total": -3741025
-      }
-    },
-    {
-      "rank": 84,
-      "code": "2347",
-      "name": "聯強",
-      "market": "TWSE",
-      "foreign": -7256,
-      "trust": 2816,
-      "dealer": 807,
-      "total": -3633,
-      "shares": {
-        "foreign": -7256124,
-        "trust": 2815727,
-        "dealer": 807426,
-        "total": -3632971
-      }
-    },
-    {
-      "rank": 85,
-      "code": "2646",
-      "name": "星宇航空",
-      "market": "TWSE",
-      "foreign": -3634,
-      "trust": -43,
-      "dealer": 59,
-      "total": -3618,
-      "shares": {
-        "foreign": -3633673,
-        "trust": -43000,
-        "dealer": 59000,
-        "total": -3617673
-      }
-    },
-    {
-      "rank": 86,
-      "code": "2883",
-      "name": "凱基金",
-      "market": "TWSE",
-      "foreign": 24362,
-      "trust": -31396,
-      "dealer": 3587,
-      "total": -3447,
-      "shares": {
-        "foreign": 24362018,
-        "trust": -31395520,
-        "dealer": 3586636,
-        "total": -3446866
-      }
-    },
-    {
-      "rank": 87,
-      "code": "4906",
-      "name": "正文",
-      "market": "TWSE",
-      "foreign": -3765,
-      "trust": 2,
-      "dealer": 318,
-      "total": -3445,
-      "shares": {
-        "foreign": -3764671,
-        "trust": 2000,
-        "dealer": 317990,
-        "total": -3444681
-      }
-    },
-    {
-      "rank": 88,
       "code": "00981T",
       "name": "平衡凱基雙核收息",
       "market": "TWSE",
       "foreign": -13,
       "trust": 0,
-      "dealer": -3279,
-      "total": -3292,
+      "dealer": -5226,
+      "total": -5239,
       "shares": {
         "foreign": -13000,
         "trust": 0,
-        "dealer": -3278633,
-        "total": -3291633
+        "dealer": -5226425,
+        "total": -5239425
       }
     },
     {
-      "rank": 89,
-      "code": "2458",
-      "name": "義隆",
+      "rank": 57,
+      "code": "00881",
+      "name": "國泰台灣科技龍頭",
       "market": "TWSE",
-      "foreign": 978,
-      "trust": -4253,
-      "dealer": 51,
-      "total": -3224,
-      "shares": {
-        "foreign": 978017,
-        "trust": -4252900,
-        "dealer": 51096,
-        "total": -3223787
-      }
-    },
-    {
-      "rank": 90,
-      "code": "8021",
-      "name": "尖點",
-      "market": "TWSE",
-      "foreign": 955,
-      "trust": -4165,
-      "dealer": 9,
-      "total": -3201,
-      "shares": {
-        "foreign": 954678,
-        "trust": -4164540,
-        "dealer": 9038,
-        "total": -3200824
-      }
-    },
-    {
-      "rank": 91,
-      "code": "00888",
-      "name": "永豐台灣ESG",
-      "market": "TPEX",
-      "foreign": -204,
+      "foreign": -679,
       "trust": 0,
-      "dealer": -2973,
-      "total": -3177,
+      "dealer": -4519,
+      "total": -5198,
       "shares": {
-        "foreign": -203890,
+        "foreign": -678968,
         "trust": 0,
-        "dealer": -2973494,
-        "total": -3177384
+        "dealer": -4519490,
+        "total": -5198458
       }
     },
     {
-      "rank": 92,
-      "code": "00719B",
-      "name": "元大美債1-3",
-      "market": "TPEX",
-      "foreign": -639,
-      "trust": 1302,
-      "dealer": -3817,
-      "total": -3153,
-      "shares": {
-        "foreign": -638783,
-        "trust": 1302000,
-        "dealer": -3816631,
-        "total": -3153414
-      }
-    },
-    {
-      "rank": 93,
-      "code": "3711",
-      "name": "日月光投控",
-      "market": "TWSE",
-      "foreign": 7639,
-      "trust": -10981,
-      "dealer": 194,
-      "total": -3148,
-      "shares": {
-        "foreign": 7638717,
-        "trust": -10980609,
-        "dealer": 193973,
-        "total": -3147919
-      }
-    },
-    {
-      "rank": 94,
-      "code": "6919",
-      "name": "康霈*",
-      "market": "TWSE",
-      "foreign": -2998,
-      "trust": 0,
-      "dealer": 35,
-      "total": -2963,
-      "shares": {
-        "foreign": -2997898,
-        "trust": 0,
-        "dealer": 34700,
-        "total": -2963198
-      }
-    },
-    {
-      "rank": 95,
-      "code": "00680L",
-      "name": "元大美債20正2",
-      "market": "TWSE",
-      "foreign": -3121,
-      "trust": 330,
-      "dealer": -147,
-      "total": -2938,
-      "shares": {
-        "foreign": -3121000,
-        "trust": 330000,
-        "dealer": -146735,
-        "total": -2937735
-      }
-    },
-    {
-      "rank": 96,
-      "code": "6108",
-      "name": "競國",
-      "market": "TWSE",
-      "foreign": -2940,
-      "trust": 0,
-      "dealer": 7,
-      "total": -2934,
-      "shares": {
-        "foreign": -2940294,
-        "trust": 0,
-        "dealer": 6794,
-        "total": -2933500
-      }
-    },
-    {
-      "rank": 97,
-      "code": "1528",
-      "name": "恩德",
-      "market": "TWSE",
-      "foreign": -2921,
-      "trust": 0,
-      "dealer": -2,
-      "total": -2923,
-      "shares": {
-        "foreign": -2920620,
-        "trust": 0,
-        "dealer": -2000,
-        "total": -2922620
-      }
-    },
-    {
-      "rank": 98,
-      "code": "2542",
-      "name": "興富發",
-      "market": "TWSE",
-      "foreign": -6157,
-      "trust": 2988,
-      "dealer": 264,
-      "total": -2905,
-      "shares": {
-        "foreign": -6157133,
-        "trust": 2988400,
-        "dealer": 263579,
-        "total": -2905154
-      }
-    },
-    {
-      "rank": 99,
-      "code": "8033",
-      "name": "雷虎",
-      "market": "TWSE",
-      "foreign": -2793,
-      "trust": 0,
-      "dealer": -3,
-      "total": -2796,
-      "shares": {
-        "foreign": -2793071,
-        "trust": 0,
-        "dealer": -3000,
-        "total": -2796071
-      }
-    },
-    {
-      "rank": 100,
-      "code": "00907",
-      "name": "永豐優息存股",
-      "market": "TWSE",
-      "foreign": 40,
-      "trust": 0,
-      "dealer": -2818,
-      "total": -2778,
-      "shares": {
-        "foreign": 40000,
-        "trust": 0,
-        "dealer": -2818200,
-        "total": -2778200
-      }
-    },
-    {
-      "rank": 101,
-      "code": "3037",
-      "name": "欣興",
-      "market": "TWSE",
-      "foreign": 2948,
-      "trust": -6082,
-      "dealer": 383,
-      "total": -2751,
-      "shares": {
-        "foreign": 2947943,
-        "trust": -6082104,
-        "dealer": 383091,
-        "total": -2751070
-      }
-    },
-    {
-      "rank": 102,
-      "code": "2455",
-      "name": "全新",
-      "market": "TWSE",
-      "foreign": -820,
-      "trust": -2150,
-      "dealer": 235,
-      "total": -2735,
-      "shares": {
-        "foreign": -819999,
-        "trust": -2150000,
-        "dealer": 234898,
-        "total": -2735101
-      }
-    },
-    {
-      "rank": 103,
-      "code": "2328",
-      "name": "廣宇",
-      "market": "TWSE",
-      "foreign": -2406,
-      "trust": 1,
-      "dealer": -250,
-      "total": -2655,
-      "shares": {
-        "foreign": -2405965,
-        "trust": 1000,
-        "dealer": -249668,
-        "total": -2654633
-      }
-    },
-    {
-      "rank": 104,
-      "code": "00864B",
-      "name": "中信美國公債0-1",
-      "market": "TPEX",
-      "foreign": -313,
-      "trust": 0,
-      "dealer": -2302,
-      "total": -2615,
-      "shares": {
-        "foreign": -313000,
-        "trust": 0,
-        "dealer": -2301627,
-        "total": -2614627
-      }
-    },
-    {
-      "rank": 105,
-      "code": "6163",
-      "name": "華電網",
-      "market": "TPEX",
-      "foreign": -2353,
-      "trust": 0,
-      "dealer": -186,
-      "total": -2539,
-      "shares": {
-        "foreign": -2352903,
-        "trust": 0,
-        "dealer": -186455,
-        "total": -2539358
-      }
-    },
-    {
-      "rank": 106,
-      "code": "5521",
-      "name": "工信",
-      "market": "TWSE",
-      "foreign": -2539,
-      "trust": 0,
-      "dealer": 3,
-      "total": -2536,
-      "shares": {
-        "foreign": -2538972,
-        "trust": 0,
-        "dealer": 3000,
-        "total": -2535972
-      }
-    },
-    {
-      "rank": 107,
-      "code": "009820",
-      "name": "元大納斯達克精選",
-      "market": "TWSE",
-      "foreign": -970,
-      "trust": 0,
-      "dealer": -1474,
-      "total": -2445,
-      "shares": {
-        "foreign": -970400,
-        "trust": 0,
-        "dealer": -1474133,
-        "total": -2444533
-      }
-    },
-    {
-      "rank": 108,
+      "rank": 58,
       "code": "00933B",
       "name": "國泰10Y+金融債",
       "market": "TPEX",
-      "foreign": -999,
+      "foreign": -139,
       "trust": 0,
-      "dealer": -1429,
-      "total": -2428,
+      "dealer": -4992,
+      "total": -5131,
       "shares": {
-        "foreign": -998672,
+        "foreign": -138672,
         "trust": 0,
-        "dealer": -1429157,
-        "total": -2427829
+        "dealer": -4991935,
+        "total": -5130607
       }
     },
     {
-      "rank": 109,
-      "code": "2405",
-      "name": "輔信",
+      "rank": 59,
+      "code": "00990B",
+      "name": "國泰收益非投等債",
+      "market": "TPEX",
+      "foreign": 12,
+      "trust": 0,
+      "dealer": -5041,
+      "total": -5029,
+      "shares": {
+        "foreign": 12000,
+        "trust": 0,
+        "dealer": -5040600,
+        "total": -5028600
+      }
+    },
+    {
+      "rank": 60,
+      "code": "5871",
+      "name": "中租-KY",
       "market": "TWSE",
-      "foreign": -2432,
-      "trust": 0,
-      "dealer": 14,
-      "total": -2418,
+      "foreign": -5796,
+      "trust": 733,
+      "dealer": 68,
+      "total": -4994,
       "shares": {
-        "foreign": -2431765,
-        "trust": 0,
-        "dealer": 14000,
-        "total": -2417765
+        "foreign": -5795951,
+        "trust": 733128,
+        "dealer": 68463,
+        "total": -4994360
       }
     },
     {
-      "rank": 110,
+      "rank": 61,
+      "code": "006208",
+      "name": "富邦台50",
+      "market": "TWSE",
+      "foreign": -1064,
+      "trust": 0,
+      "dealer": -3901,
+      "total": -4965,
+      "shares": {
+        "foreign": -1064091,
+        "trust": 0,
+        "dealer": -3900611,
+        "total": -4964702
+      }
+    },
+    {
+      "rank": 62,
+      "code": "009826",
+      "name": "貝萊德世界股票",
+      "market": "TWSE",
+      "foreign": 19,
+      "trust": 1805,
+      "dealer": -6709,
+      "total": -4885,
+      "shares": {
+        "foreign": 18651,
+        "trust": 1805000,
+        "dealer": -6708670,
+        "total": -4885019
+      }
+    },
+    {
+      "rank": 63,
+      "code": "8070",
+      "name": "長華*",
+      "market": "TWSE",
+      "foreign": 2154,
+      "trust": -6947,
+      "dealer": -47,
+      "total": -4841,
+      "shares": {
+        "foreign": 2153850,
+        "trust": -6947494,
+        "dealer": -47414,
+        "total": -4841058
+      }
+    },
+    {
+      "rank": 64,
+      "code": "00673R",
+      "name": "期元大S&P原油反1",
+      "market": "TWSE",
+      "foreign": -36,
+      "trust": 0,
+      "dealer": -4720,
+      "total": -4756,
+      "shares": {
+        "foreign": -36000,
+        "trust": 0,
+        "dealer": -4719963,
+        "total": -4755963
+      }
+    },
+    {
+      "rank": 65,
+      "code": "2646",
+      "name": "星宇航空",
+      "market": "TWSE",
+      "foreign": -4656,
+      "trust": -43,
+      "dealer": 7,
+      "total": -4692,
+      "shares": {
+        "foreign": -4656460,
+        "trust": -43000,
+        "dealer": 7000,
+        "total": -4692460
+      }
+    },
+    {
+      "rank": 66,
+      "code": "2355",
+      "name": "敬鵬",
+      "market": "TWSE",
+      "foreign": -4072,
+      "trust": 310,
+      "dealer": -750,
+      "total": -4512,
+      "shares": {
+        "foreign": -4071945,
+        "trust": 310000,
+        "dealer": -749583,
+        "total": -4511528
+      }
+    },
+    {
+      "rank": 67,
+      "code": "00686R",
+      "name": "群益臺灣加權反1",
+      "market": "TWSE",
+      "foreign": 9,
+      "trust": 0,
+      "dealer": -4442,
+      "total": -4433,
+      "shares": {
+        "foreign": 9000,
+        "trust": 0,
+        "dealer": -4441713,
+        "total": -4432713
+      }
+    },
+    {
+      "rank": 68,
+      "code": "2464",
+      "name": "盟立",
+      "market": "TWSE",
+      "foreign": -7664,
+      "trust": 3166,
+      "dealer": 168,
+      "total": -4330,
+      "shares": {
+        "foreign": -7663863,
+        "trust": 3166000,
+        "dealer": 167504,
+        "total": -4330359
+      }
+    },
+    {
+      "rank": 69,
+      "code": "00991A",
+      "name": "主動復華未來50",
+      "market": "TWSE",
+      "foreign": 13221,
+      "trust": -1100,
+      "dealer": -16327,
+      "total": -4206,
+      "shares": {
+        "foreign": 13220752,
+        "trust": -1100000,
+        "dealer": -16326619,
+        "total": -4205867
+      }
+    },
+    {
+      "rank": 70,
+      "code": "2347",
+      "name": "聯強",
+      "market": "TWSE",
+      "foreign": -6068,
+      "trust": 1542,
+      "dealer": 368,
+      "total": -4158,
+      "shares": {
+        "foreign": -6068410,
+        "trust": 1542120,
+        "dealer": 367919,
+        "total": -4158371
+      }
+    },
+    {
+      "rank": 71,
+      "code": "4916",
+      "name": "事欣科",
+      "market": "TWSE",
+      "foreign": -3693,
+      "trust": 0,
+      "dealer": -400,
+      "total": -4093,
+      "shares": {
+        "foreign": -3693252,
+        "trust": 0,
+        "dealer": -399882,
+        "total": -4093134
+      }
+    },
+    {
+      "rank": 72,
+      "code": "2323",
+      "name": "中環",
+      "market": "TWSE",
+      "foreign": -4026,
+      "trust": 0,
+      "dealer": -32,
+      "total": -4058,
+      "shares": {
+        "foreign": -4026066,
+        "trust": 0,
+        "dealer": -31691,
+        "total": -4057757
+      }
+    },
+    {
+      "rank": 73,
+      "code": "009820",
+      "name": "元大納斯達克精選",
+      "market": "TWSE",
+      "foreign": -1427,
+      "trust": 0,
+      "dealer": -2601,
+      "total": -4028,
+      "shares": {
+        "foreign": -1427000,
+        "trust": 0,
+        "dealer": -2601475,
+        "total": -4028475
+      }
+    },
+    {
+      "rank": 74,
+      "code": "00764B",
+      "name": "群益25年美債",
+      "market": "TPEX",
+      "foreign": -266,
+      "trust": 0,
+      "dealer": -3730,
+      "total": -3996,
+      "shares": {
+        "foreign": -266000,
+        "trust": 0,
+        "dealer": -3729613,
+        "total": -3995613
+      }
+    },
+    {
+      "rank": 75,
+      "code": "00922",
+      "name": "國泰台灣領袖50",
+      "market": "TWSE",
+      "foreign": -818,
+      "trust": 0,
+      "dealer": -2946,
+      "total": -3764,
+      "shares": {
+        "foreign": -818358,
+        "trust": 0,
+        "dealer": -2945557,
+        "total": -3763915
+      }
+    },
+    {
+      "rank": 76,
+      "code": "4906",
+      "name": "正文",
+      "market": "TWSE",
+      "foreign": -3971,
+      "trust": 2,
+      "dealer": 303,
+      "total": -3666,
+      "shares": {
+        "foreign": -3971151,
+        "trust": 2000,
+        "dealer": 303386,
+        "total": -3665765
+      }
+    },
+    {
+      "rank": 77,
+      "code": "2002",
+      "name": "中鋼",
+      "market": "TWSE",
+      "foreign": -3766,
+      "trust": 22,
+      "dealer": 120,
+      "total": -3624,
+      "shares": {
+        "foreign": -3766168,
+        "trust": 22123,
+        "dealer": 119549,
+        "total": -3624496
+      }
+    },
+    {
+      "rank": 78,
+      "code": "6116",
+      "name": "彩晶",
+      "market": "TWSE",
+      "foreign": -3132,
+      "trust": 0,
+      "dealer": -489,
+      "total": -3621,
+      "shares": {
+        "foreign": -3132275,
+        "trust": 0,
+        "dealer": -488931,
+        "total": -3621206
+      }
+    },
+    {
+      "rank": 79,
+      "code": "2330",
+      "name": "台積電",
+      "market": "TWSE",
+      "foreign": -8426,
+      "trust": 2020,
+      "dealer": 2864,
+      "total": -3542,
+      "shares": {
+        "foreign": -8426369,
+        "trust": 2020075,
+        "dealer": 2863806,
+        "total": -3542488
+      }
+    },
+    {
+      "rank": 80,
+      "code": "2542",
+      "name": "興富發",
+      "market": "TWSE",
+      "foreign": -6621,
+      "trust": 3042,
+      "dealer": 75,
+      "total": -3504,
+      "shares": {
+        "foreign": -6620528,
+        "trust": 3042200,
+        "dealer": 74735,
+        "total": -3503593
+      }
+    },
+    {
+      "rank": 81,
+      "code": "3189",
+      "name": "景碩",
+      "market": "TWSE",
+      "foreign": -109,
+      "trust": -3456,
+      "dealer": 77,
+      "total": -3488,
+      "shares": {
+        "foreign": -109355,
+        "trust": -3455549,
+        "dealer": 77230,
+        "total": -3487674
+      }
+    },
+    {
+      "rank": 82,
+      "code": "00992A",
+      "name": "主動群益科技創新",
+      "market": "TWSE",
+      "foreign": 13071,
+      "trust": 0,
+      "dealer": -16534,
+      "total": -3463,
+      "shares": {
+        "foreign": 13071000,
+        "trust": 0,
+        "dealer": -16534347,
+        "total": -3463347
+      }
+    },
+    {
+      "rank": 83,
+      "code": "00688L",
+      "name": "國泰20年美債正2",
+      "market": "TWSE",
+      "foreign": -95,
+      "trust": 0,
+      "dealer": -3310,
+      "total": -3405,
+      "shares": {
+        "foreign": -95000,
+        "trust": 0,
+        "dealer": -3309735,
+        "total": -3404735
+      }
+    },
+    {
+      "rank": 84,
+      "code": "00676R",
+      "name": "富邦臺灣加權反1",
+      "market": "TWSE",
+      "foreign": -931,
+      "trust": 0,
+      "dealer": -2375,
+      "total": -3306,
+      "shares": {
+        "foreign": -931000,
+        "trust": 0,
+        "dealer": -2374879,
+        "total": -3305879
+      }
+    },
+    {
+      "rank": 85,
+      "code": "3715",
+      "name": "定穎投控",
+      "market": "TWSE",
+      "foreign": -3099,
+      "trust": 0,
+      "dealer": -202,
+      "total": -3301,
+      "shares": {
+        "foreign": -3098867,
+        "trust": 0,
+        "dealer": -202213,
+        "total": -3301080
+      }
+    },
+    {
+      "rank": 86,
+      "code": "2458",
+      "name": "義隆",
+      "market": "TWSE",
+      "foreign": 2279,
+      "trust": -5657,
+      "dealer": 93,
+      "total": -3286,
+      "shares": {
+        "foreign": 2278725,
+        "trust": -5657162,
+        "dealer": 92863,
+        "total": -3285574
+      }
+    },
+    {
+      "rank": 87,
+      "code": "2328",
+      "name": "廣宇",
+      "market": "TWSE",
+      "foreign": -2989,
+      "trust": 1,
+      "dealer": -241,
+      "total": -3229,
+      "shares": {
+        "foreign": -2989477,
+        "trust": 1000,
+        "dealer": -240975,
+        "total": -3229452
+      }
+    },
+    {
+      "rank": 88,
       "code": "00641R",
       "name": "富邦日本反1",
       "market": "TWSE",
       "foreign": 0,
       "trust": 0,
-      "dealer": -2387,
-      "total": -2387,
+      "dealer": -3211,
+      "total": -3211,
       "shares": {
         "foreign": 0,
         "trust": 0,
-        "dealer": -2387117,
-        "total": -2387117
+        "dealer": -3211017,
+        "total": -3211017
+      }
+    },
+    {
+      "rank": 89,
+      "code": "00713",
+      "name": "元大台灣高息低波",
+      "market": "TWSE",
+      "foreign": -28,
+      "trust": 2895,
+      "dealer": -6066,
+      "total": -3198,
+      "shares": {
+        "foreign": -27527,
+        "trust": 2895000,
+        "dealer": -6065889,
+        "total": -3198416
+      }
+    },
+    {
+      "rank": 90,
+      "code": "4576",
+      "name": "大銀微系統",
+      "market": "TWSE",
+      "foreign": -3065,
+      "trust": -52,
+      "dealer": -28,
+      "total": -3145,
+      "shares": {
+        "foreign": -3064734,
+        "trust": -52000,
+        "dealer": -28338,
+        "total": -3145072
+      }
+    },
+    {
+      "rank": 91,
+      "code": "1303",
+      "name": "南亞",
+      "market": "TWSE",
+      "foreign": 68691,
+      "trust": -78624,
+      "dealer": 6799,
+      "total": -3134,
+      "shares": {
+        "foreign": 68691110,
+        "trust": -78623960,
+        "dealer": 6798779,
+        "total": -3134071
+      }
+    },
+    {
+      "rank": 92,
+      "code": "1802",
+      "name": "台玻",
+      "market": "TWSE",
+      "foreign": -1783,
+      "trust": 2417,
+      "dealer": -3655,
+      "total": -3021,
+      "shares": {
+        "foreign": -1782933,
+        "trust": 2417000,
+        "dealer": -3654882,
+        "total": -3020815
+      }
+    },
+    {
+      "rank": 93,
+      "code": "00955",
+      "name": "中信日本商社",
+      "market": "TPEX",
+      "foreign": -186,
+      "trust": 0,
+      "dealer": -2771,
+      "total": -2957,
+      "shares": {
+        "foreign": -185980,
+        "trust": 0,
+        "dealer": -2770561,
+        "total": -2956541
+      }
+    },
+    {
+      "rank": 94,
+      "code": "00888",
+      "name": "永豐台灣ESG",
+      "market": "TPEX",
+      "foreign": -768,
+      "trust": 0,
+      "dealer": -2154,
+      "total": -2922,
+      "shares": {
+        "foreign": -767990,
+        "trust": 0,
+        "dealer": -2153912,
+        "total": -2921902
+      }
+    },
+    {
+      "rank": 95,
+      "code": "2633",
+      "name": "台灣高鐵",
+      "market": "TWSE",
+      "foreign": 5850,
+      "trust": -8718,
+      "dealer": 8,
+      "total": -2860,
+      "shares": {
+        "foreign": 5849940,
+        "trust": -8718000,
+        "dealer": 8000,
+        "total": -2860060
+      }
+    },
+    {
+      "rank": 96,
+      "code": "2605",
+      "name": "新興",
+      "market": "TWSE",
+      "foreign": -2723,
+      "trust": 0,
+      "dealer": -98,
+      "total": -2821,
+      "shares": {
+        "foreign": -2722680,
+        "trust": 0,
+        "dealer": -98182,
+        "total": -2820862
+      }
+    },
+    {
+      "rank": 97,
+      "code": "1909",
+      "name": "榮成",
+      "market": "TWSE",
+      "foreign": -2887,
+      "trust": 0,
+      "dealer": 119,
+      "total": -2768,
+      "shares": {
+        "foreign": -2887401,
+        "trust": 0,
+        "dealer": 119000,
+        "total": -2768401
+      }
+    },
+    {
+      "rank": 98,
+      "code": "00877",
+      "name": "復華中國5G",
+      "market": "TPEX",
+      "foreign": -67,
+      "trust": 0,
+      "dealer": -2699,
+      "total": -2766,
+      "shares": {
+        "foreign": -67000,
+        "trust": 0,
+        "dealer": -2698555,
+        "total": -2765555
+      }
+    },
+    {
+      "rank": 99,
+      "code": "4763",
+      "name": "材料*-KY",
+      "market": "TWSE",
+      "foreign": 13591,
+      "trust": -16347,
+      "dealer": 35,
+      "total": -2721,
+      "shares": {
+        "foreign": 13591062,
+        "trust": -16347000,
+        "dealer": 35056,
+        "total": -2720882
+      }
+    },
+    {
+      "rank": 100,
+      "code": "00950B",
+      "name": "凱基A級公司債",
+      "market": "TPEX",
+      "foreign": 1155,
+      "trust": 0,
+      "dealer": -3856,
+      "total": -2701,
+      "shares": {
+        "foreign": 1155000,
+        "trust": 0,
+        "dealer": -3856103,
+        "total": -2701103
+      }
+    },
+    {
+      "rank": 101,
+      "code": "00415A",
+      "name": "主動群益核心50",
+      "market": "TWSE",
+      "foreign": 868,
+      "trust": 0,
+      "dealer": -3487,
+      "total": -2618,
+      "shares": {
+        "foreign": 868300,
+        "trust": 0,
+        "dealer": -3486718,
+        "total": -2618418
+      }
+    },
+    {
+      "rank": 102,
+      "code": "1536",
+      "name": "和大",
+      "market": "TWSE",
+      "foreign": -2557,
+      "trust": 0,
+      "dealer": 12,
+      "total": -2545,
+      "shares": {
+        "foreign": -2556842,
+        "trust": 0,
+        "dealer": 11917,
+        "total": -2544925
+      }
+    },
+    {
+      "rank": 103,
+      "code": "5351",
+      "name": "鈺創",
+      "market": "TPEX",
+      "foreign": -2527,
+      "trust": 5,
+      "dealer": -6,
+      "total": -2528,
+      "shares": {
+        "foreign": -2526638,
+        "trust": 5000,
+        "dealer": -6154,
+        "total": -2527792
+      }
+    },
+    {
+      "rank": 104,
+      "code": "009800",
+      "name": "中信NASDAQ",
+      "market": "TWSE",
+      "foreign": -201,
+      "trust": 0,
+      "dealer": -2256,
+      "total": -2457,
+      "shares": {
+        "foreign": -201000,
+        "trust": 0,
+        "dealer": -2255529,
+        "total": -2456529
+      }
+    },
+    {
+      "rank": 105,
+      "code": "00639",
+      "name": "富邦深100",
+      "market": "TWSE",
+      "foreign": -670,
+      "trust": 0,
+      "dealer": -1761,
+      "total": -2431,
+      "shares": {
+        "foreign": -670000,
+        "trust": 0,
+        "dealer": -1761130,
+        "total": -2431130
+      }
+    },
+    {
+      "rank": 106,
+      "code": "2365",
+      "name": "昆盈",
+      "market": "TWSE",
+      "foreign": -2397,
+      "trust": 0,
+      "dealer": -28,
+      "total": -2425,
+      "shares": {
+        "foreign": -2397215,
+        "trust": 0,
+        "dealer": -27717,
+        "total": -2424932
+      }
+    },
+    {
+      "rank": 107,
+      "code": "8021",
+      "name": "尖點",
+      "market": "TWSE",
+      "foreign": 437,
+      "trust": -2808,
+      "dealer": -20,
+      "total": -2392,
+      "shares": {
+        "foreign": 436695,
+        "trust": -2808324,
+        "dealer": -20088,
+        "total": -2391717
+      }
+    },
+    {
+      "rank": 108,
+      "code": "2455",
+      "name": "全新",
+      "market": "TWSE",
+      "foreign": -818,
+      "trust": -1974,
+      "dealer": 403,
+      "total": -2388,
+      "shares": {
+        "foreign": -817734,
+        "trust": -1973798,
+        "dealer": 403398,
+        "total": -2388134
+      }
+    },
+    {
+      "rank": 109,
+      "code": "2408",
+      "name": "南亞科",
+      "market": "TWSE",
+      "foreign": -25012,
+      "trust": 21452,
+      "dealer": 1185,
+      "total": -2375,
+      "shares": {
+        "foreign": -25012116,
+        "trust": 21452230,
+        "dealer": 1184955,
+        "total": -2374931
+      }
+    },
+    {
+      "rank": 110,
+      "code": "4526",
+      "name": "東台",
+      "market": "TWSE",
+      "foreign": -2297,
+      "trust": 0,
+      "dealer": -66,
+      "total": -2363,
+      "shares": {
+        "foreign": -2297350,
+        "trust": 0,
+        "dealer": -66000,
+        "total": -2363350
       }
     },
     {
       "rank": 111,
-      "code": "00639",
-      "name": "富邦深100",
+      "code": "1904",
+      "name": "正隆",
       "market": "TWSE",
-      "foreign": -682,
+      "foreign": -2333,
       "trust": 0,
-      "dealer": -1682,
-      "total": -2364,
+      "dealer": 0,
+      "total": -2333,
       "shares": {
-        "foreign": -682000,
+        "foreign": -2333375,
         "trust": 0,
-        "dealer": -1681622,
-        "total": -2363622
+        "dealer": 239,
+        "total": -2333136
       }
     },
     {
       "rank": 112,
-      "code": "4960",
-      "name": "誠美材",
+      "code": "00635U",
+      "name": "期元大S&P黃金",
       "market": "TWSE",
-      "foreign": -2438,
+      "foreign": -1166,
       "trust": 0,
-      "dealer": 83,
-      "total": -2355,
+      "dealer": -1131,
+      "total": -2297,
       "shares": {
-        "foreign": -2438201,
+        "foreign": -1166077,
         "trust": 0,
-        "dealer": 83125,
-        "total": -2355076
+        "dealer": -1130576,
+        "total": -2296653
       }
     },
     {
       "rank": 113,
-      "code": "00410A",
-      "name": "主動永豐科技趨勢",
+      "code": "2474",
+      "name": "可成",
       "market": "TWSE",
-      "foreign": 2489,
-      "trust": 0,
-      "dealer": -4841,
-      "total": -2352,
+      "foreign": 3971,
+      "trust": -6506,
+      "dealer": 384,
+      "total": -2151,
       "shares": {
-        "foreign": 2489000,
-        "trust": 0,
-        "dealer": -4840865,
-        "total": -2351865
+        "foreign": 3970706,
+        "trust": -6505963,
+        "dealer": 384477,
+        "total": -2150780
       }
     },
     {
       "rank": 114,
-      "code": "1103",
-      "name": "嘉泥",
-      "market": "TWSE",
-      "foreign": -2363,
-      "trust": 0,
-      "dealer": 20,
-      "total": -2343,
+      "code": "3211",
+      "name": "順達",
+      "market": "TPEX",
+      "foreign": 2846,
+      "trust": -5158,
+      "dealer": 193,
+      "total": -2120,
       "shares": {
-        "foreign": -2362912,
-        "trust": 0,
-        "dealer": 20000,
-        "total": -2342912
+        "foreign": 2846124,
+        "trust": -5158429,
+        "dealer": 192682,
+        "total": -2119623
       }
     },
     {
       "rank": 115,
-      "code": "009800",
-      "name": "中信NASDAQ",
+      "code": "2349",
+      "name": "錸德",
       "market": "TWSE",
-      "foreign": -234,
+      "foreign": -2059,
       "trust": 0,
-      "dealer": -2089,
-      "total": -2323,
+      "dealer": -17,
+      "total": -2076,
       "shares": {
-        "foreign": -234000,
+        "foreign": -2059261,
         "trust": 0,
-        "dealer": -2089266,
-        "total": -2323266
+        "dealer": -17000,
+        "total": -2076261
       }
     },
     {
       "rank": 116,
-      "code": "00877",
-      "name": "復華中國5G",
-      "market": "TPEX",
-      "foreign": -132,
+      "code": "3048",
+      "name": "益登",
+      "market": "TWSE",
+      "foreign": -2004,
       "trust": 0,
-      "dealer": -2162,
-      "total": -2294,
+      "dealer": -13,
+      "total": -2017,
       "shares": {
-        "foreign": -132000,
+        "foreign": -2004209,
         "trust": 0,
-        "dealer": -2161694,
-        "total": -2293694
+        "dealer": -12932,
+        "total": -2017141
       }
     },
     {
       "rank": 117,
-      "code": "3694",
-      "name": "海華",
-      "market": "TWSE",
-      "foreign": -2301,
-      "trust": 0,
-      "dealer": 9,
-      "total": -2292,
+      "code": "00719B",
+      "name": "元大美債1-3",
+      "market": "TPEX",
+      "foreign": -354,
+      "trust": 1418,
+      "dealer": -3081,
+      "total": -2017,
       "shares": {
-        "foreign": -2301371,
-        "trust": 0,
-        "dealer": 9358,
-        "total": -2292013
+        "foreign": -354000,
+        "trust": 1418000,
+        "dealer": -3080810,
+        "total": -2016810
       }
     },
     {
       "rank": 118,
-      "code": "1101",
-      "name": "台泥",
+      "code": "2104",
+      "name": "國際中橡",
       "market": "TWSE",
-      "foreign": -2668,
-      "trust": 22,
-      "dealer": 355,
-      "total": -2291,
+      "foreign": -2020,
+      "trust": 0,
+      "dealer": 29,
+      "total": -1991,
       "shares": {
-        "foreign": -2667754,
-        "trust": 22000,
-        "dealer": 354777,
-        "total": -2290977
+        "foreign": -2020222,
+        "trust": 0,
+        "dealer": 29000,
+        "total": -1991222
       }
     },
     {
       "rank": 119,
-      "code": "2388",
-      "name": "威盛",
+      "code": "6112",
+      "name": "邁達特",
       "market": "TWSE",
-      "foreign": -2341,
-      "trust": 21,
-      "dealer": 81,
-      "total": -2239,
+      "foreign": -1929,
+      "trust": 0,
+      "dealer": -9,
+      "total": -1938,
       "shares": {
-        "foreign": -2341441,
-        "trust": 21000,
-        "dealer": 81174,
-        "total": -2239267
+        "foreign": -1928652,
+        "trust": 0,
+        "dealer": -9177,
+        "total": -1937829
       }
     },
     {
       "rank": 120,
-      "code": "4566",
-      "name": "時碩工業",
+      "code": "3694",
+      "name": "海華",
       "market": "TWSE",
-      "foreign": -2229,
+      "foreign": -1924,
       "trust": 0,
-      "dealer": -8,
-      "total": -2238,
+      "dealer": -5,
+      "total": -1928,
       "shares": {
-        "foreign": -2229243,
+        "foreign": -1923554,
         "trust": 0,
-        "dealer": -8434,
-        "total": -2237677
+        "dealer": -4864,
+        "total": -1928418
       }
     },
     {
       "rank": 121,
-      "code": "5351",
-      "name": "鈺創",
-      "market": "TPEX",
-      "foreign": -2237,
-      "trust": 22,
-      "dealer": -19,
-      "total": -2234,
+      "code": "00947",
+      "name": "台新臺灣IC設計",
+      "market": "TWSE",
+      "foreign": -1654,
+      "trust": 0,
+      "dealer": -264,
+      "total": -1918,
       "shares": {
-        "foreign": -2237006,
-        "trust": 22000,
-        "dealer": -19073,
-        "total": -2234079
+        "foreign": -1654000,
+        "trust": 0,
+        "dealer": -264109,
+        "total": -1918109
       }
     },
     {
       "rank": 122,
-      "code": "00688L",
-      "name": "國泰20年美債正2",
+      "code": "2312",
+      "name": "金寶",
       "market": "TWSE",
-      "foreign": -283,
-      "trust": 0,
-      "dealer": -1860,
-      "total": -2143,
+      "foreign": -1972,
+      "trust": -70,
+      "dealer": 146,
+      "total": -1895,
       "shares": {
-        "foreign": -283000,
-        "trust": 0,
-        "dealer": -1859695,
-        "total": -2142695
+        "foreign": -1971616,
+        "trust": -70000,
+        "dealer": 146292,
+        "total": -1895324
       }
     },
     {
       "rank": 123,
-      "code": "5392",
-      "name": "能率",
+      "code": "00864B",
+      "name": "中信美國公債0-1",
       "market": "TPEX",
-      "foreign": -2132,
+      "foreign": -98,
       "trust": 0,
-      "dealer": 15,
-      "total": -2117,
+      "dealer": -1797,
+      "total": -1895,
       "shares": {
-        "foreign": -2131943,
+        "foreign": -98000,
         "trust": 0,
-        "dealer": 14750,
-        "total": -2117193
+        "dealer": -1797101,
+        "total": -1895101
       }
     },
     {
       "rank": 124,
-      "code": "6620",
-      "name": "漢達",
+      "code": "00687B",
+      "name": "國泰20年美債",
       "market": "TPEX",
-      "foreign": -1635,
-      "trust": 0,
-      "dealer": -458,
-      "total": -2093,
+      "foreign": 341,
+      "trust": 300,
+      "dealer": -2525,
+      "total": -1884,
       "shares": {
-        "foreign": -1634798,
-        "trust": 0,
-        "dealer": -457826,
-        "total": -2092624
+        "foreign": 341100,
+        "trust": 300000,
+        "dealer": -2525180,
+        "total": -1884080
       }
     },
     {
       "rank": 125,
-      "code": "00939",
-      "name": "統一台灣高息動能",
+      "code": "1101",
+      "name": "台泥",
       "market": "TWSE",
-      "foreign": -475,
-      "trust": 0,
-      "dealer": -1600,
-      "total": -2075,
+      "foreign": -2589,
+      "trust": 11,
+      "dealer": 709,
+      "total": -1869,
       "shares": {
-        "foreign": -475000,
-        "trust": 0,
-        "dealer": -1600126,
-        "total": -2075126
+        "foreign": -2589252,
+        "trust": 11000,
+        "dealer": 709305,
+        "total": -1868947
       }
     },
     {
       "rank": 126,
-      "code": "6112",
-      "name": "邁達特",
-      "market": "TWSE",
-      "foreign": -2020,
+      "code": "6163",
+      "name": "華電網",
+      "market": "TPEX",
+      "foreign": -1618,
       "trust": 0,
-      "dealer": -43,
-      "total": -2063,
+      "dealer": -231,
+      "total": -1849,
       "shares": {
-        "foreign": -2019912,
+        "foreign": -1617981,
         "trust": 0,
-        "dealer": -43251,
-        "total": -2063163
+        "dealer": -231094,
+        "total": -1849075
       }
     },
     {
       "rank": 127,
-      "code": "5314",
-      "name": "世紀*",
-      "market": "TPEX",
-      "foreign": -1783,
+      "code": "4960",
+      "name": "誠美材",
+      "market": "TWSE",
+      "foreign": -1927,
       "trust": 0,
-      "dealer": -255,
-      "total": -2038,
+      "dealer": 81,
+      "total": -1846,
       "shares": {
-        "foreign": -1783131,
+        "foreign": -1927134,
         "trust": 0,
-        "dealer": -254994,
-        "total": -2038125
+        "dealer": 80984,
+        "total": -1846150
       }
     },
     {
       "rank": 128,
-      "code": "00635U",
-      "name": "期元大S&P黃金",
+      "code": "3311",
+      "name": "閎暉",
       "market": "TWSE",
-      "foreign": -1340,
+      "foreign": -1811,
       "trust": 0,
-      "dealer": -656,
-      "total": -1996,
+      "dealer": 2,
+      "total": -1809,
       "shares": {
-        "foreign": -1339811,
+        "foreign": -1811417,
         "trust": 0,
-        "dealer": -656311,
-        "total": -1996122
+        "dealer": 2000,
+        "total": -1809417
       }
     },
     {
       "rank": 129,
-      "code": "2349",
-      "name": "錸德",
+      "code": "2883",
+      "name": "凱基金",
       "market": "TWSE",
-      "foreign": -1974,
-      "trust": 0,
-      "dealer": -6,
-      "total": -1980,
+      "foreign": 17933,
+      "trust": -22661,
+      "dealer": 2984,
+      "total": -1744,
       "shares": {
-        "foreign": -1973878,
-        "trust": 0,
-        "dealer": -6000,
-        "total": -1979878
+        "foreign": 17933412,
+        "trust": -22661347,
+        "dealer": 2984336,
+        "total": -1743599
       }
     },
     {
       "rank": 130,
-      "code": "2887I",
-      "name": "台新新光辛特",
+      "code": "6005",
+      "name": "群益證",
       "market": "TWSE",
-      "foreign": -1970,
-      "trust": 0,
+      "foreign": -1725,
+      "trust": -6,
       "dealer": 0,
-      "total": -1970,
+      "total": -1731,
       "shares": {
-        "foreign": -1970000,
-        "trust": 0,
+        "foreign": -1724960,
+        "trust": -5905,
         "dealer": 0,
-        "total": -1970000
+        "total": -1730865
       }
     },
     {
       "rank": 131,
-      "code": "2474",
-      "name": "可成",
+      "code": "00939",
+      "name": "統一台灣高息動能",
       "market": "TWSE",
-      "foreign": 2649,
-      "trust": -5118,
-      "dealer": 504,
-      "total": -1965,
+      "foreign": -510,
+      "trust": 0,
+      "dealer": -1219,
+      "total": -1729,
       "shares": {
-        "foreign": 2648653,
-        "trust": -5117829,
-        "dealer": 504046,
-        "total": -1965130
+        "foreign": -510000,
+        "trust": 0,
+        "dealer": -1219162,
+        "total": -1729162
       }
     },
     {
       "rank": 132,
-      "code": "3163",
-      "name": "波若威",
+      "code": "3081",
+      "name": "聯亞",
       "market": "TPEX",
-      "foreign": -1731,
-      "trust": -274,
-      "dealer": 40,
-      "total": -1965,
+      "foreign": 118,
+      "trust": -1870,
+      "dealer": 49,
+      "total": -1703,
       "shares": {
-        "foreign": -1731240,
-        "trust": -273525,
-        "dealer": 39875,
-        "total": -1964890
+        "foreign": 118246,
+        "trust": -1870126,
+        "dealer": 49126,
+        "total": -1702754
       }
     },
     {
       "rank": 133,
-      "code": "2002",
-      "name": "中鋼",
+      "code": "1103",
+      "name": "嘉泥",
       "market": "TWSE",
-      "foreign": -2473,
-      "trust": 44,
-      "dealer": 467,
-      "total": -1962,
+      "foreign": -1723,
+      "trust": 0,
+      "dealer": 29,
+      "total": -1694,
       "shares": {
-        "foreign": -2473209,
-        "trust": 44123,
-        "dealer": 466824,
-        "total": -1962262
+        "foreign": -1723074,
+        "trust": 0,
+        "dealer": 29000,
+        "total": -1694074
       }
     },
     {
       "rank": 134,
-      "code": "1909",
-      "name": "榮成",
+      "code": "6213",
+      "name": "聯茂",
       "market": "TWSE",
-      "foreign": -2168,
-      "trust": 0,
-      "dealer": 225,
-      "total": -1943,
+      "foreign": -4463,
+      "trust": 2971,
+      "dealer": -195,
+      "total": -1686,
       "shares": {
-        "foreign": -2168437,
-        "trust": 0,
-        "dealer": 225000,
-        "total": -1943437
+        "foreign": -4462943,
+        "trust": 2971436,
+        "dealer": -194986,
+        "total": -1686493
       }
     },
     {
       "rank": 135,
-      "code": "00416A",
-      "name": "主動台新臺灣中小",
+      "code": "0052",
+      "name": "富邦科技",
       "market": "TWSE",
-      "foreign": 1818,
+      "foreign": -5776,
       "trust": 0,
-      "dealer": -3761,
-      "total": -1943,
+      "dealer": 4104,
+      "total": -1672,
       "shares": {
-        "foreign": 1818000,
+        "foreign": -5776291,
         "trust": 0,
-        "dealer": -3760853,
-        "total": -1942853
+        "dealer": 4103927,
+        "total": -1672364
       }
     },
     {
       "rank": 136,
-      "code": "1904",
-      "name": "正隆",
+      "code": "2820",
+      "name": "華票",
       "market": "TWSE",
-      "foreign": -1959,
+      "foreign": -1792,
       "trust": 0,
-      "dealer": 36,
-      "total": -1924,
+      "dealer": 137,
+      "total": -1655,
       "shares": {
-        "foreign": -1959111,
+        "foreign": -1791827,
         "trust": 0,
-        "dealer": 35582,
-        "total": -1923529
+        "dealer": 137000,
+        "total": -1654827
       }
     },
     {
       "rank": 137,
-      "code": "2820",
-      "name": "華票",
+      "code": "00646",
+      "name": "元大S&P500",
       "market": "TWSE",
-      "foreign": -1980,
-      "trust": 0,
-      "dealer": 83,
-      "total": -1897,
+      "foreign": -116,
+      "trust": 520,
+      "dealer": -2053,
+      "total": -1649,
       "shares": {
-        "foreign": -1980224,
-        "trust": 0,
-        "dealer": 83000,
-        "total": -1897224
+        "foreign": -115761,
+        "trust": 520000,
+        "dealer": -2053055,
+        "total": -1648816
       }
     },
     {
       "rank": 138,
-      "code": "1597",
-      "name": "直得",
-      "market": "TWSE",
-      "foreign": -2035,
-      "trust": 0,
-      "dealer": 146,
-      "total": -1889,
+      "code": "3163",
+      "name": "波若威",
+      "market": "TPEX",
+      "foreign": -908,
+      "trust": -749,
+      "dealer": 18,
+      "total": -1639,
       "shares": {
-        "foreign": -2035249,
-        "trust": 0,
-        "dealer": 146453,
-        "total": -1888796
+        "foreign": -908192,
+        "trust": -748525,
+        "dealer": 17509,
+        "total": -1639208
       }
     },
     {
       "rank": 139,
-      "code": "5904",
-      "name": "寶雅*",
-      "market": "TPEX",
-      "foreign": -2159,
-      "trust": 343,
-      "dealer": -45,
-      "total": -1861,
+      "code": "3016",
+      "name": "嘉晶",
+      "market": "TWSE",
+      "foreign": -1626,
+      "trust": 0,
+      "dealer": -13,
+      "total": -1639,
       "shares": {
-        "foreign": -2159304,
-        "trust": 343300,
-        "dealer": -45153,
-        "total": -1861157
+        "foreign": -1626125,
+        "trust": 0,
+        "dealer": -13059,
+        "total": -1639184
       }
     },
     {
       "rank": 140,
-      "code": "3450",
-      "name": "聯鈞",
+      "code": "8033",
+      "name": "雷虎",
       "market": "TWSE",
-      "foreign": -1800,
+      "foreign": -1634,
       "trust": 0,
-      "dealer": -16,
-      "total": -1816,
+      "dealer": -4,
+      "total": -1638,
       "shares": {
-        "foreign": -1800333,
+        "foreign": -1633743,
         "trust": 0,
-        "dealer": -15703,
-        "total": -1816036
+        "dealer": -4000,
+        "total": -1637743
       }
     },
     {
       "rank": 141,
-      "code": "1409",
-      "name": "新纖",
+      "code": "2887I",
+      "name": "台新新光辛特",
       "market": "TWSE",
-      "foreign": -1585,
+      "foreign": -1633,
       "trust": 0,
-      "dealer": -226,
-      "total": -1811,
+      "dealer": 0,
+      "total": -1633,
       "shares": {
-        "foreign": -1585168,
+        "foreign": -1633000,
         "trust": 0,
-        "dealer": -225583,
-        "total": -1810751
+        "dealer": 0,
+        "total": -1633000
       }
     },
     {
       "rank": 142,
-      "code": "6190",
-      "name": "萬泰科",
-      "market": "TPEX",
-      "foreign": -1852,
+      "code": "1434",
+      "name": "福懋",
+      "market": "TWSE",
+      "foreign": -1568,
       "trust": 0,
-      "dealer": 44,
-      "total": -1808,
+      "dealer": -12,
+      "total": -1580,
       "shares": {
-        "foreign": -1852455,
+        "foreign": -1568061,
         "trust": 0,
-        "dealer": 44046,
-        "total": -1808409
+        "dealer": -12000,
+        "total": -1580061
       }
     },
     {
       "rank": 143,
-      "code": "6005",
-      "name": "群益證",
-      "market": "TWSE",
-      "foreign": -1772,
-      "trust": 5,
-      "dealer": 0,
-      "total": -1767,
+      "code": "6245",
+      "name": "立端",
+      "market": "TPEX",
+      "foreign": -2728,
+      "trust": 10,
+      "dealer": 1157,
+      "total": -1561,
       "shares": {
-        "foreign": -1772075,
-        "trust": 5095,
-        "dealer": 0,
-        "total": -1766980
+        "foreign": -2728223,
+        "trust": 10001,
+        "dealer": 1156971,
+        "total": -1561251
       }
     },
     {
       "rank": 144,
-      "code": "2104",
-      "name": "國際中橡",
+      "code": "00907",
+      "name": "永豐優息存股",
       "market": "TWSE",
-      "foreign": -1766,
+      "foreign": 140,
       "trust": 0,
-      "dealer": 58,
-      "total": -1708,
+      "dealer": -1686,
+      "total": -1546,
       "shares": {
-        "foreign": -1765886,
+        "foreign": 140000,
         "trust": 0,
-        "dealer": 58000,
-        "total": -1707886
+        "dealer": -1685703,
+        "total": -1545703
       }
     },
     {
       "rank": 145,
-      "code": "6245",
-      "name": "立端",
-      "market": "TPEX",
-      "foreign": -2906,
-      "trust": 120,
-      "dealer": 1106,
-      "total": -1680,
+      "code": "2388",
+      "name": "威盛",
+      "market": "TWSE",
+      "foreign": -1694,
+      "trust": 4,
+      "dealer": 149,
+      "total": -1541,
       "shares": {
-        "foreign": -2905792,
-        "trust": 120057,
-        "dealer": 1106117,
-        "total": -1679618
+        "foreign": -1694104,
+        "trust": 4000,
+        "dealer": 149285,
+        "total": -1540819
       }
     },
     {
       "rank": 146,
-      "code": "4763",
-      "name": "材料*-KY",
-      "market": "TWSE",
-      "foreign": 18680,
-      "trust": -20428,
-      "dealer": 74,
-      "total": -1673,
+      "code": "8069",
+      "name": "元太",
+      "market": "TPEX",
+      "foreign": -5946,
+      "trust": 4275,
+      "dealer": 165,
+      "total": -1507,
       "shares": {
-        "foreign": 18680415,
-        "trust": -20428000,
-        "dealer": 74357,
-        "total": -1673228
+        "foreign": -5946135,
+        "trust": 4274878,
+        "dealer": 164684,
+        "total": -1506573
       }
     },
     {
       "rank": 147,
-      "code": "00646",
-      "name": "元大S&P500",
+      "code": "00991B",
+      "name": "貝萊德A級公司債",
       "market": "TWSE",
-      "foreign": -112,
-      "trust": 790,
-      "dealer": -2350,
-      "total": -1671,
+      "foreign": -489,
+      "trust": 0,
+      "dealer": -1001,
+      "total": -1490,
       "shares": {
-        "foreign": -111742,
-        "trust": 790000,
-        "dealer": -2349743,
-        "total": -1671485
+        "foreign": -489000,
+        "trust": 0,
+        "dealer": -1000605,
+        "total": -1489605
       }
     },
     {
       "rank": 148,
-      "code": "00413A",
-      "name": "主動玉山關鍵科技",
+      "code": "2606",
+      "name": "裕民",
       "market": "TWSE",
-      "foreign": -14,
-      "trust": 0,
-      "dealer": -1653,
-      "total": -1667,
+      "foreign": -5515,
+      "trust": 4215,
+      "dealer": -170,
+      "total": -1470,
       "shares": {
-        "foreign": -14000,
-        "trust": 0,
-        "dealer": -1653150,
-        "total": -1667150
+        "foreign": -5514818,
+        "trust": 4215000,
+        "dealer": -169851,
+        "total": -1469669
       }
     },
     {
       "rank": 149,
-      "code": "00951",
-      "name": "台新日本半導體",
+      "code": "9958",
+      "name": "世紀鋼",
       "market": "TWSE",
-      "foreign": -1896,
-      "trust": 0,
-      "dealer": 244,
-      "total": -1652,
+      "foreign": -1335,
+      "trust": -100,
+      "dealer": 10,
+      "total": -1425,
       "shares": {
-        "foreign": -1895780,
-        "trust": 0,
-        "dealer": 243948,
-        "total": -1651832
+        "foreign": -1335000,
+        "trust": -100000,
+        "dealer": 10176,
+        "total": -1424824
       }
     },
     {
       "rank": 150,
-      "code": "9958",
-      "name": "世紀鋼",
+      "code": "9103",
+      "name": "美德醫療-DR",
       "market": "TWSE",
-      "foreign": -1569,
-      "trust": -100,
-      "dealer": 21,
-      "total": -1648,
+      "foreign": -1406,
+      "trust": 0,
+      "dealer": -1,
+      "total": -1407,
       "shares": {
-        "foreign": -1569152,
-        "trust": -100000,
-        "dealer": 21076,
-        "total": -1648076
+        "foreign": -1406000,
+        "trust": 0,
+        "dealer": -684,
+        "total": -1406684
       }
     },
     {
       "rank": 151,
-      "code": "00859B",
-      "name": "群益0-1年美債",
-      "market": "TPEX",
-      "foreign": -337,
+      "code": "00419A",
+      "name": "主動施羅德AI台股",
+      "market": "TWSE",
+      "foreign": -798,
       "trust": 0,
-      "dealer": -1263,
-      "total": -1600,
+      "dealer": -556,
+      "total": -1354,
       "shares": {
-        "foreign": -336971,
+        "foreign": -798000,
         "trust": 0,
-        "dealer": -1263014,
-        "total": -1599985
+        "dealer": -556354,
+        "total": -1354354
       }
     },
     {
       "rank": 152,
-      "code": "3211",
-      "name": "順達",
-      "market": "TPEX",
-      "foreign": 3315,
-      "trust": -5006,
-      "dealer": 91,
-      "total": -1599,
+      "code": "2838",
+      "name": "聯邦銀",
+      "market": "TWSE",
+      "foreign": -1367,
+      "trust": 0,
+      "dealer": 15,
+      "total": -1352,
       "shares": {
-        "foreign": 3315064,
-        "trust": -5005589,
-        "dealer": 91188,
-        "total": -1599337
+        "foreign": -1367427,
+        "trust": 0,
+        "dealer": 15108,
+        "total": -1352319
       }
     },
     {
       "rank": 153,
-      "code": "6244",
-      "name": "茂迪",
+      "code": "6697",
+      "name": "東捷資訊",
       "market": "TPEX",
-      "foreign": -1591,
+      "foreign": -1340,
       "trust": 0,
       "dealer": -5,
-      "total": -1595,
+      "total": -1346,
       "shares": {
-        "foreign": -1590859,
+        "foreign": -1340204,
         "trust": 0,
-        "dealer": -4503,
-        "total": -1595362
+        "dealer": -5407,
+        "total": -1345611
       }
     },
     {
       "rank": 154,
-      "code": "6271",
-      "name": "同欣電",
-      "market": "TWSE",
-      "foreign": -2230,
-      "trust": 691,
-      "dealer": -47,
-      "total": -1586,
+      "code": "5392",
+      "name": "能率",
+      "market": "TPEX",
+      "foreign": -1337,
+      "trust": 0,
+      "dealer": 22,
+      "total": -1315,
       "shares": {
-        "foreign": -2230062,
-        "trust": 691000,
-        "dealer": -46914,
-        "total": -1585976
+        "foreign": -1336670,
+        "trust": 0,
+        "dealer": 21883,
+        "total": -1314787
       }
     },
     {
       "rank": 155,
-      "code": "9904",
-      "name": "寶成",
+      "code": "3645",
+      "name": "達邁",
       "market": "TWSE",
-      "foreign": 293,
-      "trust": -2805,
-      "dealer": 926,
-      "total": -1585,
+      "foreign": -1264,
+      "trust": 0,
+      "dealer": -31,
+      "total": -1295,
       "shares": {
-        "foreign": 293425,
-        "trust": -2804521,
-        "dealer": 925789,
-        "total": -1585307
+        "foreign": -1264202,
+        "trust": 0,
+        "dealer": -30976,
+        "total": -1295178
       }
     },
     {
       "rank": 156,
-      "code": "2233",
-      "name": "宇隆",
+      "code": "1597",
+      "name": "直得",
       "market": "TWSE",
-      "foreign": -1617,
-      "trust": 0,
-      "dealer": 38,
-      "total": -1578,
+      "foreign": -1450,
+      "trust": 120,
+      "dealer": 45,
+      "total": -1285,
       "shares": {
-        "foreign": -1616640,
-        "trust": 0,
-        "dealer": 38409,
-        "total": -1578231
+        "foreign": -1449954,
+        "trust": 120000,
+        "dealer": 44716,
+        "total": -1285238
       }
     },
     {
       "rank": 157,
-      "code": "3048",
-      "name": "益登",
-      "market": "TWSE",
-      "foreign": -1587,
+      "code": "4533",
+      "name": "協易機",
+      "market": "TPEX",
+      "foreign": -1209,
       "trust": 0,
-      "dealer": 13,
-      "total": -1574,
+      "dealer": -75,
+      "total": -1284,
       "shares": {
-        "foreign": -1586870,
+        "foreign": -1209206,
         "trust": 0,
-        "dealer": 13163,
-        "total": -1573707
+        "dealer": -75168,
+        "total": -1284374
       }
     },
     {
       "rank": 158,
-      "code": "9103",
-      "name": "美德醫療-DR",
+      "code": "6152",
+      "name": "百一",
       "market": "TWSE",
-      "foreign": -1521,
+      "foreign": -1283,
       "trust": 0,
-      "dealer": -3,
-      "total": -1524,
+      "dealer": 25,
+      "total": -1259,
       "shares": {
-        "foreign": -1521000,
+        "foreign": -1283377,
         "trust": 0,
-        "dealer": -3104,
-        "total": -1524104
+        "dealer": 24792,
+        "total": -1258585
       }
     },
     {
       "rank": 159,
-      "code": "6901",
-      "name": "鑽石投資",
-      "market": "TWSE",
-      "foreign": -1512,
+      "code": "00969B",
+      "name": "元大零息超長美債",
+      "market": "TPEX",
+      "foreign": -9,
       "trust": 0,
-      "dealer": 13,
-      "total": -1499,
+      "dealer": -1247,
+      "total": -1256,
       "shares": {
-        "foreign": -1512225,
+        "foreign": -9000,
         "trust": 0,
-        "dealer": 13265,
-        "total": -1498960
+        "dealer": -1246980,
+        "total": -1255980
       }
     },
     {
       "rank": 160,
-      "code": "00945B",
-      "name": "凱基美國非投等債",
+      "code": "00413A",
+      "name": "主動玉山關鍵科技",
       "market": "TWSE",
-      "foreign": -565,
+      "foreign": -54,
       "trust": 0,
-      "dealer": -926,
-      "total": -1491,
+      "dealer": -1157,
+      "total": -1211,
       "shares": {
-        "foreign": -565000,
+        "foreign": -54000,
         "trust": 0,
-        "dealer": -926000,
-        "total": -1491000
+        "dealer": -1156713,
+        "total": -1210713
       }
     },
     {
       "rank": 161,
-      "code": "2367",
-      "name": "燿華",
+      "code": "2106",
+      "name": "建大",
       "market": "TWSE",
-      "foreign": -1402,
+      "foreign": -1192,
       "trust": 0,
-      "dealer": -84,
-      "total": -1487,
+      "dealer": -9,
+      "total": -1201,
       "shares": {
-        "foreign": -1402150,
+        "foreign": -1192109,
         "trust": 0,
-        "dealer": -84472,
-        "total": -1486622
+        "dealer": -9073,
+        "total": -1201182
       }
     },
     {
       "rank": 162,
-      "code": "00993A",
-      "name": "主動安聯台灣",
+      "code": "4532",
+      "name": "瑞智",
       "market": "TWSE",
-      "foreign": -334,
-      "trust": 0,
-      "dealer": -1146,
-      "total": -1479,
+      "foreign": -1191,
+      "trust": -5,
+      "dealer": -4,
+      "total": -1200,
       "shares": {
-        "foreign": -333910,
-        "trust": 0,
-        "dealer": -1145579,
-        "total": -1479489
+        "foreign": -1190520,
+        "trust": -5419,
+        "dealer": -4000,
+        "total": -1199939
       }
     },
     {
       "rank": 163,
-      "code": "3234",
-      "name": "光環",
+      "code": "00751B",
+      "name": "元大AAA至A公司債",
       "market": "TPEX",
-      "foreign": -1447,
+      "foreign": 447,
       "trust": 0,
-      "dealer": -10,
-      "total": -1457,
+      "dealer": -1633,
+      "total": -1186,
       "shares": {
-        "foreign": -1447346,
+        "foreign": 447000,
         "trust": 0,
-        "dealer": -10000,
-        "total": -1457346
+        "dealer": -1633460,
+        "total": -1186460
       }
     },
     {
       "rank": 164,
-      "code": "00996A",
-      "name": "主動兆豐台灣豐收",
+      "code": "5521",
+      "name": "工信",
       "market": "TWSE",
-      "foreign": -764,
+      "foreign": -1158,
       "trust": 0,
-      "dealer": -653,
-      "total": -1417,
+      "dealer": -2,
+      "total": -1160,
       "shares": {
-        "foreign": -764000,
+        "foreign": -1157509,
         "trust": 0,
-        "dealer": -653115,
-        "total": -1417115
+        "dealer": -2000,
+        "total": -1159509
       }
     },
     {
       "rank": 165,
-      "code": "1434",
-      "name": "福懋",
+      "code": "3717",
+      "name": "聯嘉投控",
       "market": "TWSE",
-      "foreign": -1413,
+      "foreign": -911,
       "trust": 0,
-      "dealer": 15,
-      "total": -1398,
+      "dealer": -244,
+      "total": -1154,
       "shares": {
-        "foreign": -1412529,
+        "foreign": -910618,
         "trust": 0,
-        "dealer": 15000,
-        "total": -1397529
+        "dealer": -243882,
+        "total": -1154500
       }
     },
     {
       "rank": 166,
-      "code": "6234",
-      "name": "高僑",
-      "market": "TPEX",
-      "foreign": -1341,
-      "trust": 0,
-      "dealer": -13,
-      "total": -1354,
+      "code": "1605",
+      "name": "華新",
+      "market": "TWSE",
+      "foreign": -2153,
+      "trust": -9,
+      "dealer": 1014,
+      "total": -1148,
       "shares": {
-        "foreign": -1340950,
-        "trust": 0,
-        "dealer": -12890,
-        "total": -1353840
+        "foreign": -2152713,
+        "trust": -9447,
+        "dealer": 1013673,
+        "total": -1148487
       }
     },
     {
       "rank": 167,
-      "code": "3645",
-      "name": "達邁",
-      "market": "TWSE",
-      "foreign": -1348,
+      "code": "6620",
+      "name": "漢達",
+      "market": "TPEX",
+      "foreign": -834,
       "trust": 0,
-      "dealer": -5,
-      "total": -1353,
+      "dealer": -303,
+      "total": -1137,
       "shares": {
-        "foreign": -1348132,
+        "foreign": -833575,
         "trust": 0,
-        "dealer": -5309,
-        "total": -1353441
+        "dealer": -303034,
+        "total": -1136609
       }
     },
     {
       "rank": 168,
-      "code": "6215",
-      "name": "和椿",
+      "code": "00996A",
+      "name": "主動兆豐台灣豐收",
       "market": "TWSE",
-      "foreign": -1321,
+      "foreign": -1224,
       "trust": 0,
-      "dealer": -18,
-      "total": -1339,
+      "dealer": 90,
+      "total": -1134,
       "shares": {
-        "foreign": -1321194,
+        "foreign": -1224000,
         "trust": 0,
-        "dealer": -17718,
-        "total": -1338912
+        "dealer": 90480,
+        "total": -1133520
       }
     },
     {
       "rank": 169,
-      "code": "3576",
-      "name": "聯合再生",
+      "code": "6257",
+      "name": "矽格",
       "market": "TWSE",
-      "foreign": -1362,
-      "trust": 0,
-      "dealer": 29,
-      "total": -1333,
+      "foreign": 4084,
+      "trust": -5340,
+      "dealer": 142,
+      "total": -1114,
       "shares": {
-        "foreign": -1361786,
-        "trust": 0,
-        "dealer": 29000,
-        "total": -1332786
+        "foreign": 4084048,
+        "trust": -5340000,
+        "dealer": 142445,
+        "total": -1113507
       }
     },
     {
       "rank": 170,
-      "code": "4561",
-      "name": "健椿",
+      "code": "4534",
+      "name": "慶騰",
       "market": "TPEX",
-      "foreign": -1319,
+      "foreign": -1107,
       "trust": 0,
-      "dealer": -5,
-      "total": -1324,
+      "dealer": 0,
+      "total": -1107,
       "shares": {
-        "foreign": -1319407,
+        "foreign": -1107015,
         "trust": 0,
-        "dealer": -4898,
-        "total": -1324305
+        "dealer": 0,
+        "total": -1107015
       }
     },
     {
       "rank": 171,
-      "code": "4912",
-      "name": "聯德控股-KY",
+      "code": "3050",
+      "name": "鈺德",
       "market": "TWSE",
-      "foreign": -1313,
+      "foreign": -1099,
       "trust": 0,
-      "dealer": -4,
-      "total": -1318,
+      "dealer": 13,
+      "total": -1086,
       "shares": {
-        "foreign": -1313391,
+        "foreign": -1098872,
         "trust": 0,
-        "dealer": -4255,
-        "total": -1317646
+        "dealer": 13000,
+        "total": -1085872
       }
     },
     {
       "rank": 172,
-      "code": "4306",
-      "name": "炎洲",
-      "market": "TWSE",
-      "foreign": -1303,
+      "code": "6190",
+      "name": "萬泰科",
+      "market": "TPEX",
+      "foreign": -1126,
       "trust": 0,
-      "dealer": 47,
-      "total": -1256,
+      "dealer": 42,
+      "total": -1084,
       "shares": {
-        "foreign": -1303263,
+        "foreign": -1126367,
         "trust": 0,
-        "dealer": 47000,
-        "total": -1256263
+        "dealer": 42362,
+        "total": -1084005
       }
     },
     {
       "rank": 173,
-      "code": "6609",
-      "name": "瀧澤科",
-      "market": "TPEX",
-      "foreign": -1250,
+      "code": "2233",
+      "name": "宇隆",
+      "market": "TWSE",
+      "foreign": -1113,
       "trust": 0,
-      "dealer": -1,
-      "total": -1251,
+      "dealer": 51,
+      "total": -1062,
       "shares": {
-        "foreign": -1249894,
+        "foreign": -1112757,
         "trust": 0,
-        "dealer": -1057,
-        "total": -1250951
+        "dealer": 50531,
+        "total": -1062226
       }
     },
     {
       "rank": 174,
-      "code": "3081",
-      "name": "聯亞",
-      "market": "TPEX",
-      "foreign": -71,
-      "trust": -1177,
-      "dealer": -2,
-      "total": -1250,
+      "code": "00915",
+      "name": "凱基優選高股息30",
+      "market": "TWSE",
+      "foreign": -223,
+      "trust": 0,
+      "dealer": -838,
+      "total": -1061,
       "shares": {
-        "foreign": -70834,
-        "trust": -1177488,
-        "dealer": -1632,
-        "total": -1249954
+        "foreign": -223000,
+        "trust": 0,
+        "dealer": -838336,
+        "total": -1061336
       }
     },
     {
       "rank": 175,
-      "code": "3717",
-      "name": "聯嘉投控",
+      "code": "1528",
+      "name": "恩德",
       "market": "TWSE",
-      "foreign": -775,
+      "foreign": -1065,
       "trust": 0,
-      "dealer": -473,
-      "total": -1247,
+      "dealer": 6,
+      "total": -1059,
       "shares": {
-        "foreign": -774551,
+        "foreign": -1064721,
         "trust": 0,
-        "dealer": -472726,
-        "total": -1247277
+        "dealer": 6000,
+        "total": -1058721
       }
     },
     {
       "rank": 176,
-      "code": "00991B",
-      "name": "貝萊德A級公司債",
+      "code": "2101",
+      "name": "南港",
       "market": "TWSE",
-      "foreign": 87,
+      "foreign": -1154,
       "trust": 0,
-      "dealer": -1324,
-      "total": -1237,
+      "dealer": 109,
+      "total": -1045,
       "shares": {
-        "foreign": 87000,
+        "foreign": -1154032,
         "trust": 0,
-        "dealer": -1324045,
-        "total": -1237045
+        "dealer": 108587,
+        "total": -1045445
       }
     },
     {
       "rank": 177,
-      "code": "8076",
-      "name": "伍豐",
+      "code": "5904",
+      "name": "寶雅*",
       "market": "TPEX",
-      "foreign": -1247,
-      "trust": 0,
-      "dealer": 26,
-      "total": -1220,
+      "foreign": -1780,
+      "trust": 834,
+      "dealer": -85,
+      "total": -1032,
       "shares": {
-        "foreign": -1246561,
-        "trust": 0,
-        "dealer": 26206,
-        "total": -1220355
+        "foreign": -1780348,
+        "trust": 833700,
+        "dealer": -84977,
+        "total": -1031625
       }
     },
     {
       "rank": 178,
-      "code": "2406",
-      "name": "國碩",
-      "market": "TWSE",
-      "foreign": -1219,
-      "trust": 0,
-      "dealer": 3,
-      "total": -1216,
+      "code": "6274",
+      "name": "台燿",
+      "market": "TPEX",
+      "foreign": -765,
+      "trust": -788,
+      "dealer": 522,
+      "total": -1031,
       "shares": {
-        "foreign": -1219452,
-        "trust": 0,
-        "dealer": 3415,
-        "total": -1216037
+        "foreign": -765315,
+        "trust": -787565,
+        "dealer": 521997,
+        "total": -1030883
       }
     },
     {
       "rank": 179,
-      "code": "7767",
-      "name": "仁大資訊",
-      "market": "TPEX",
-      "foreign": -1199,
+      "code": "00951",
+      "name": "台新日本半導體",
+      "market": "TWSE",
+      "foreign": -1421,
       "trust": 0,
-      "dealer": 0,
-      "total": -1199,
+      "dealer": 393,
+      "total": -1028,
       "shares": {
-        "foreign": -1198922,
+        "foreign": -1421000,
         "trust": 0,
-        "dealer": 0,
-        "total": -1198922
+        "dealer": 393126,
+        "total": -1027874
       }
     },
     {
       "rank": 180,
-      "code": "8069",
-      "name": "元太",
+      "code": "6182",
+      "name": "合晶",
       "market": "TPEX",
-      "foreign": -5611,
-      "trust": 4007,
-      "dealer": 408,
-      "total": -1196,
+      "foreign": 283,
+      "trust": 0,
+      "dealer": -1298,
+      "total": -1015,
       "shares": {
-        "foreign": -5610808,
-        "trust": 4006580,
-        "dealer": 407797,
-        "total": -1196431
+        "foreign": 283181,
+        "trust": 0,
+        "dealer": -1298251,
+        "total": -1015070
       }
     },
     {
       "rank": 181,
-      "code": "4510",
-      "name": "高鋒",
-      "market": "TPEX",
-      "foreign": -1163,
-      "trust": 0,
-      "dealer": -23,
-      "total": -1186,
+      "code": "3231",
+      "name": "緯創",
+      "market": "TWSE",
+      "foreign": 5714,
+      "trust": 705,
+      "dealer": -7432,
+      "total": -1013,
       "shares": {
-        "foreign": -1162764,
-        "trust": 0,
-        "dealer": -22846,
-        "total": -1185610
+        "foreign": 5713727,
+        "trust": 704627,
+        "dealer": -7431835,
+        "total": -1013481
       }
     },
     {
       "rank": 182,
-      "code": "4532",
-      "name": "瑞智",
-      "market": "TWSE",
-      "foreign": -1169,
-      "trust": -5,
-      "dealer": 18,
-      "total": -1156,
-      "shares": {
-        "foreign": -1168830,
-        "trust": -5419,
-        "dealer": 18000,
-        "total": -1156249
-      }
-    },
-    {
-      "rank": 183,
-      "code": "2345",
-      "name": "智邦",
-      "market": "TWSE",
-      "foreign": 2221,
-      "trust": -3437,
-      "dealer": 61,
-      "total": -1155,
-      "shares": {
-        "foreign": 2220574,
-        "trust": -3436780,
-        "dealer": 61222,
-        "total": -1154984
-      }
-    },
-    {
-      "rank": 184,
-      "code": "6257",
-      "name": "矽格",
-      "market": "TWSE",
-      "foreign": 2307,
-      "trust": -3564,
-      "dealer": 121,
-      "total": -1136,
-      "shares": {
-        "foreign": 2307108,
-        "trust": -3564000,
-        "dealer": 120964,
-        "total": -1135928
-      }
-    },
-    {
-      "rank": 185,
       "code": "00669R",
       "name": "國泰美國道瓊反1",
       "market": "TWSE",
       "foreign": 0,
       "trust": 0,
-      "dealer": -1131,
-      "total": -1131,
+      "dealer": -992,
+      "total": -992,
       "shares": {
         "foreign": 0,
         "trust": 0,
-        "dealer": -1130807,
-        "total": -1130807
+        "dealer": -991807,
+        "total": -991807
+      }
+    },
+    {
+      "rank": 183,
+      "code": "00412A",
+      "name": "主動安聯亞半導體",
+      "market": "TWSE",
+      "foreign": -2204,
+      "trust": 0,
+      "dealer": 1212,
+      "total": -992,
+      "shares": {
+        "foreign": -2203952,
+        "trust": 0,
+        "dealer": 1212159,
+        "total": -991793
+      }
+    },
+    {
+      "rank": 184,
+      "code": "8932",
+      "name": "智通*",
+      "market": "TPEX",
+      "foreign": -734,
+      "trust": 0,
+      "dealer": -250,
+      "total": -985,
+      "shares": {
+        "foreign": -734342,
+        "trust": 0,
+        "dealer": -250456,
+        "total": -984798
+      }
+    },
+    {
+      "rank": 185,
+      "code": "00701",
+      "name": "國泰股利精選30",
+      "market": "TWSE",
+      "foreign": -21,
+      "trust": 0,
+      "dealer": -960,
+      "total": -981,
+      "shares": {
+        "foreign": -21381,
+        "trust": 0,
+        "dealer": -959657,
+        "total": -981038
       }
     },
     {
       "rank": 186,
-      "code": "4534",
-      "name": "慶騰",
-      "market": "TPEX",
-      "foreign": -1118,
+      "code": "2465",
+      "name": "麗臺",
+      "market": "TWSE",
+      "foreign": -854,
       "trust": 0,
-      "dealer": 0,
-      "total": -1118,
+      "dealer": -115,
+      "total": -969,
       "shares": {
-        "foreign": -1117866,
+        "foreign": -854265,
         "trust": 0,
-        "dealer": 0,
-        "total": -1117866
+        "dealer": -114945,
+        "total": -969210
       }
     },
     {
       "rank": 187,
-      "code": "00969B",
-      "name": "元大零息超長美債",
-      "market": "TPEX",
-      "foreign": -267,
-      "trust": 0,
-      "dealer": -851,
-      "total": -1118,
+      "code": "3042",
+      "name": "晶技",
+      "market": "TWSE",
+      "foreign": -936,
+      "trust": -69,
+      "dealer": 39,
+      "total": -965,
       "shares": {
-        "foreign": -267000,
-        "trust": 0,
-        "dealer": -850520,
-        "total": -1117520
+        "foreign": -935614,
+        "trust": -69000,
+        "dealer": 39469,
+        "total": -965145
       }
     },
     {
       "rank": 188,
-      "code": "2419",
-      "name": "仲琦",
-      "market": "TWSE",
-      "foreign": -1114,
-      "trust": 0,
-      "dealer": -2,
-      "total": -1116,
+      "code": "6488",
+      "name": "環球晶",
+      "market": "TPEX",
+      "foreign": -2910,
+      "trust": 2711,
+      "dealer": -762,
+      "total": -961,
       "shares": {
-        "foreign": -1113828,
-        "trust": 0,
-        "dealer": -2376,
-        "total": -1116204
+        "foreign": -2910325,
+        "trust": 2711300,
+        "dealer": -761641,
+        "total": -960666
       }
     },
     {
       "rank": 189,
-      "code": "00912",
-      "name": "中信臺灣智慧50",
+      "code": "00993A",
+      "name": "主動安聯台灣",
       "market": "TWSE",
-      "foreign": 21,
+      "foreign": 525,
       "trust": 0,
-      "dealer": -1123,
-      "total": -1102,
+      "dealer": -1465,
+      "total": -940,
       "shares": {
-        "foreign": 21040,
+        "foreign": 525090,
         "trust": 0,
-        "dealer": -1123450,
-        "total": -1102410
+        "dealer": -1464832,
+        "total": -939742
       }
     },
     {
       "rank": 190,
-      "code": "00887",
-      "name": "永豐中國科技50大",
-      "market": "TPEX",
-      "foreign": -897,
+      "code": "2103",
+      "name": "台橡",
+      "market": "TWSE",
+      "foreign": -972,
       "trust": 0,
-      "dealer": -176,
-      "total": -1073,
+      "dealer": 35,
+      "total": -938,
       "shares": {
-        "foreign": -897000,
+        "foreign": -972253,
         "trust": 0,
-        "dealer": -176349,
-        "total": -1073349
+        "dealer": 34635,
+        "total": -937618
       }
     },
     {
       "rank": 191,
-      "code": "0055",
-      "name": "元大MSCI金融",
-      "market": "TWSE",
-      "foreign": -37,
+      "code": "5314",
+      "name": "世紀*",
+      "market": "TPEX",
+      "foreign": -724,
       "trust": 0,
-      "dealer": -1030,
-      "total": -1067,
+      "dealer": -209,
+      "total": -933,
       "shares": {
-        "foreign": -36970,
+        "foreign": -724123,
         "trust": 0,
-        "dealer": -1030108,
-        "total": -1067078
+        "dealer": -208569,
+        "total": -932692
       }
     },
     {
       "rank": 192,
-      "code": "2912",
-      "name": "統一超",
+      "code": "4306",
+      "name": "炎洲",
       "market": "TWSE",
-      "foreign": 2860,
-      "trust": -3993,
-      "dealer": 66,
-      "total": -1067,
+      "foreign": -967,
+      "trust": 0,
+      "dealer": 36,
+      "total": -931,
       "shares": {
-        "foreign": 2860062,
-        "trust": -3992802,
-        "dealer": 65967,
-        "total": -1066773
+        "foreign": -967088,
+        "trust": 0,
+        "dealer": 36000,
+        "total": -931088
       }
     },
     {
       "rank": 193,
-      "code": "4540",
-      "name": "全球傳動",
-      "market": "TWSE",
-      "foreign": -1103,
+      "code": "00859B",
+      "name": "群益0-1年美債",
+      "market": "TPEX",
+      "foreign": -146,
       "trust": 0,
-      "dealer": 38,
-      "total": -1066,
+      "dealer": -765,
+      "total": -911,
       "shares": {
-        "foreign": -1103386,
+        "foreign": -145971,
         "trust": 0,
-        "dealer": 37706,
-        "total": -1065680
+        "dealer": -764817,
+        "total": -910788
       }
     },
     {
       "rank": 194,
-      "code": "1301",
-      "name": "台塑",
+      "code": "1313",
+      "name": "聯成",
       "market": "TWSE",
-      "foreign": -14951,
-      "trust": 13521,
-      "dealer": 366,
-      "total": -1064,
+      "foreign": -950,
+      "trust": 0,
+      "dealer": 44,
+      "total": -906,
       "shares": {
-        "foreign": -14950683,
-        "trust": 13520563,
-        "dealer": 366177,
-        "total": -1063943
+        "foreign": -949712,
+        "trust": 0,
+        "dealer": 43702,
+        "total": -906010
       }
     },
     {
       "rank": 195,
-      "code": "00412A",
-      "name": "主動安聯亞半導體",
+      "code": "2367",
+      "name": "燿華",
       "market": "TWSE",
-      "foreign": -3290,
-      "trust": 0,
-      "dealer": 2241,
-      "total": -1049,
+      "foreign": -827,
+      "trust": 1,
+      "dealer": -71,
+      "total": -897,
       "shares": {
-        "foreign": -3289952,
-        "trust": 0,
-        "dealer": 2240991,
-        "total": -1048961
+        "foreign": -826822,
+        "trust": 1000,
+        "dealer": -70707,
+        "total": -896529
       }
     },
     {
       "rank": 196,
-      "code": "1416",
-      "name": "廣豐",
-      "market": "TWSE",
-      "foreign": -1060,
+      "code": "8086",
+      "name": "宏捷科",
+      "market": "TPEX",
+      "foreign": -955,
       "trust": 0,
-      "dealer": 15,
-      "total": -1045,
+      "dealer": 69,
+      "total": -886,
       "shares": {
-        "foreign": -1060488,
+        "foreign": -955478,
         "trust": 0,
-        "dealer": 15000,
-        "total": -1045488
+        "dealer": 69015,
+        "total": -886463
       }
     },
     {
       "rank": 197,
-      "code": "8086",
-      "name": "宏捷科",
+      "code": "3580",
+      "name": "友威科",
       "market": "TPEX",
-      "foreign": -1071,
+      "foreign": -877,
       "trust": 0,
-      "dealer": 29,
-      "total": -1042,
+      "dealer": 0,
+      "total": -877,
       "shares": {
-        "foreign": -1071337,
+        "foreign": -877415,
         "trust": 0,
-        "dealer": 29121,
-        "total": -1042216
+        "dealer": 452,
+        "total": -876963
       }
     },
     {
       "rank": 198,
-      "code": "4903",
-      "name": "聯光通",
-      "market": "TPEX",
-      "foreign": -1041,
+      "code": "6215",
+      "name": "和椿",
+      "market": "TWSE",
+      "foreign": -872,
       "trust": 0,
-      "dealer": 1,
-      "total": -1040,
+      "dealer": 5,
+      "total": -867,
       "shares": {
-        "foreign": -1041345,
+        "foreign": -872063,
         "trust": 0,
-        "dealer": 1000,
-        "total": -1040345
+        "dealer": 5343,
+        "total": -866720
       }
     },
     {
       "rank": 199,
-      "code": "00701",
-      "name": "國泰股利精選30",
-      "market": "TWSE",
-      "foreign": -57,
+      "code": "00887",
+      "name": "永豐中國科技50大",
+      "market": "TPEX",
+      "foreign": -113,
       "trust": 0,
-      "dealer": -980,
-      "total": -1037,
+      "dealer": -752,
+      "total": -865,
       "shares": {
-        "foreign": -57159,
+        "foreign": -113000,
         "trust": 0,
-        "dealer": -979580,
-        "total": -1036739
+        "dealer": -752423,
+        "total": -865423
       }
     },
     {
       "rank": 200,
-      "code": "6811",
-      "name": "宏碁資訊",
-      "market": "TPEX",
-      "foreign": -1027,
+      "code": "4108",
+      "name": "懷特",
+      "market": "TWSE",
+      "foreign": -855,
       "trust": 0,
-      "dealer": 5,
-      "total": -1022,
+      "dealer": -6,
+      "total": -861,
       "shares": {
-        "foreign": -1027130,
+        "foreign": -855000,
         "trust": 0,
-        "dealer": 5313,
-        "total": -1021817
+        "dealer": -6000,
+        "total": -861000
       }
     }
   ]
